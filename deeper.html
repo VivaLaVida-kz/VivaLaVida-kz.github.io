@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Понять себя глубже — VivaLaVida</title>
+  <meta name="description" content="Интерактивные модели: нервная система, стресс-реакция, мозг, эмоции в теле, мысли и чувства — простыми словами и с источниками.">
+  <meta name="theme-color" content="#D8EDEB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pangolin&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/deeper.css">
+
+  <script>
+    try { var t = localStorage.getItem('vlv-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Главная</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Разделы <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <a href="social.html" class="drop-link">
+            <span class="drop-ico">👥</span>
+            <span><b>Социальные трудности</b><small>Буллинг, семья, школа, общество</small></span>
+          </a>
+          <a href="mental.html" class="drop-link">
+            <span class="drop-ico">🧠</span>
+            <span><b>Психическое здоровье</b><small>Настроение, тревога, РПП, ОКР, СДВГ</small></span>
+          </a>
+          <a href="emotional.html" class="drop-link">
+            <span class="drop-ico">💜</span>
+            <span><b>Эмоциональное состояние</b><small>Стресс, выгорание, самооценка</small></span>
+          </a>
+          <a href="deeper.html" class="drop-link">
+            <span class="drop-ico">🔬</span>
+            <span><b>Понять себя глубже</b><small>Нервная система, мозг, эмоции, мысли</small></span>
+          </a>
+        </div>
+      </li>
+      <li><a href="deeper.html" class="nav-link active">Понять себя</a></li>
+      <li><a href="calm.html" class="nav-link">Уголок спокойствия</a></li>
+      <li><a href="index.html#support" class="nav-link">Поддержка</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Контакты <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <!-- ЗАГЛУШКИ: впиши настоящие контакты вместо [скоро появится] -->
+          <a href="#" class="drop-link"><span class="drop-ico">✉</span><span><b>Почта</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">✈</span><span><b>Telegram</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">📷</span><span><b>Instagram</b><small>[скоро появится]</small></span></a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+            <a href="diary.html" class="theme-toggle" title="Мой дневник" aria-label="Мой дневник"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4.3" fill="currentColor"/><path d="M3.5 22c0-4.9 3.8-8.3 8.5-8.3s8.5 3.4 8.5 8.3z" fill="currentColor"/></svg></a>
+      <button class="theme-toggle lang-toggle" data-lang-toggle aria-label="Сменить язык">RU</button>
+            <button class="theme-toggle" data-theme-toggle aria-label="Ночная тема">☾</button>
+      <button class="btn btn-help" data-open-help><span class="dot"></span><span class="txt">Нужна помощь</span></button>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="deep-hero">
+      <div class="wrap deep-hero-grid">
+        <div class="reveal">
+          <a href="index.html" class="back-link">← На главную</a>
+          <span class="eyebrow">как это устроено внутри</span>
+          <h1>Понять себя <span class="hl">глубже</span></h1>
+          <p class="deep-lead">
+            Что делает нервная система, когда страшно? Почему от стресса трудно думать?
+            Как мысли меняют чувства? Здесь всё это можно не только прочитать, но и
+            «покрутить руками»: каждая модель — живая.
+          </p>
+          <p class="deep-disclaimer">
+            🔍 Это упрощённые научные модели, чтобы лучше понимать себя.
+            Это <b>не диагностика</b> и не замена специалиста. Источники — в конце каждого модуля.
+          </p>
+        </div>
+        <div class="deep-hero-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 320 260" class="deep-orbit">
+            <circle cx="160" cy="130" r="96" class="orbit-line"/>
+            <circle cx="160" cy="130" r="58" class="orbit-line"/>
+            <g class="orbit-spin">
+              <circle cx="160" cy="34" r="22" class="orbit-dot d1"/><text x="160" y="41" text-anchor="middle">🫀</text>
+              <circle cx="256" cy="130" r="22" class="orbit-dot d2"/><text x="256" y="137" text-anchor="middle">🧠</text>
+              <circle cx="160" cy="226" r="22" class="orbit-dot d3"/><text x="160" y="233" text-anchor="middle">💗</text>
+              <circle cx="64" cy="130" r="22" class="orbit-dot d4"/><text x="64" y="137" text-anchor="middle">💭</text>
+            </g>
+            <circle cx="160" cy="130" r="30" class="orbit-core"/>
+            <text x="160" y="138" text-anchor="middle" class="orbit-me">я</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <nav class="pill-bar" aria-label="Модули">
+      <div class="wrap pill-row">
+        <button class="pill-tab active" data-module="nervous"><span>🫀</span>Нервная система</button>
+        <button class="pill-tab" data-module="brainmod"><span>🧠</span>Мозг</button>
+        <button class="pill-tab" data-module="emotions"><span>💗</span>Эмоции и тело</button>
+        <button class="pill-tab" data-module="thoughts"><span>💭</span>Мысли и чувства</button>
+      </div>
+    </nav>
+
+
+    <div class="wrap modules">
+
+      <section class="module active" id="nervous">
+        <header class="module-head">
+          <h2>🫀 Нервная система: газ и тормоз</h2>
+          <p>
+            Сердцебиение, дыхание, пищеварение — всем этим управляет <b>вегетативная нервная система</b>.
+            Она работает сама, без нашего решения. У неё две ветви, которые постоянно уравновешивают друг друга:
+          </p>
+          <div class="two-branches">
+            <div class="branch gas"><b>⚡ Симпатическая — «газ»</b><span>Включает режим «бей или беги»: сердце чаще, дыхание быстрее, энергия — в мышцы.</span></div>
+            <div class="branch brake"><b>🌿 Парасимпатическая — «тормоз»</b><span>Режим «отдыхай и переваривай»: сердце спокойнее, тело восстанавливается.</span></div>
+          </div>
+        </header>
+
+        <!-- 1.1 ПУЛЬТ ТЕЛА -->
+        <article class="lab" id="gas-brake">
+          <div class="lab-head">
+            <h3>Пульт тела</h3>
+            <p>Выбери ситуацию или двигай ползунок — и посмотри, как меняется тело. Потом попробуй «медленный выдох».</p>
+          </div>
+          <div class="lab-grid">
+            <div class="lab-controls">
+              <div class="scene-btns">
+                <button class="scene" data-level="8">😴 Лежу под пледом</button>
+                <button class="scene" data-level="35">🙋 Отвечаю у доски</button>
+                <button class="scene" data-level="60">📱 Пришло неприятное сообщение</button>
+                <button class="scene" data-level="92">🐕 На меня лает большая собака</button>
+              </div>
+              <label class="range-label" for="ans-range">Насколько тело чувствует опасность: <b class="ans-val">20</b></label>
+              <input type="range" id="ans-range" class="ans-range" min="0" max="100" value="20">
+              <div class="balance">
+                <span>🌿 тормоз</span>
+                <div class="balance-bar"><i class="balance-fill"></i></div>
+                <span>газ ⚡</span>
+              </div>
+              <button class="btn btn-primary exhale-btn">🌬 Сделать 3 медленных выдоха</button>
+              <p class="lab-tip">Медленное дыхание с длинным выдохом — один из немногих способов <i>сознательно</i> нажать на «тормоз»: исследования показывают, что оно усиливает работу парасимпатической системы.</p>
+            </div>
+
+            <div class="body-dash">
+              <div class="dash-card">
+                <svg viewBox="0 0 60 54" class="dash-heart"><path d="M30 50 C10 36 2 26 2 15 C2 7 8 2 15 2 C22 2 27 6 30 11 C33 6 38 2 45 2 C52 2 58 7 58 15 C58 26 50 36 30 50Z"/></svg>
+                <b class="hr-val">70</b><small>ударов в минуту</small><span>Сердце</span>
+              </div>
+              <div class="dash-card">
+                <svg viewBox="0 0 60 54" class="dash-lungs"><path d="M27 6 V24 C27 30 22 44 12 48 C4 50 3 40 5 30 C7 18 14 10 22 10 Z"/><path d="M33 6 V24 C33 30 38 44 48 48 C56 50 57 40 55 30 C53 18 46 10 38 10 Z"/></svg>
+                <b class="br-val">14</b><small>вдохов в минуту</small><span>Дыхание</span>
+              </div>
+              <div class="dash-card">
+                <svg viewBox="0 0 60 40" class="dash-eye"><path d="M2 20 C14 4 46 4 58 20 C46 36 14 36 2 20Z" class="eye-white"/><circle cx="30" cy="20" r="11" class="eye-iris"/><circle cx="30" cy="20" r="4" class="eye-pupil"/></svg>
+                <b class="pu-val">обычные</b><small>зрачки</small><span>Глаза</span>
+              </div>
+              <div class="dash-card">
+                <svg viewBox="0 0 60 54" class="dash-stomach"><path d="M24 4 C24 14 18 16 16 24 C12 40 26 50 40 46 C54 42 56 26 46 22 C38 19 34 26 30 22 C27 18 32 12 32 4Z"/></svg>
+                <b class="di-val">работает</b><small>пищеварение</small><span>Живот</span>
+              </div>
+              <div class="dash-card">
+                <svg viewBox="0 0 60 54" class="dash-muscle"><path d="M8 40 C8 28 16 22 24 22 C26 12 34 6 42 10 C50 14 52 26 46 34 C40 44 24 48 8 40Z"/></svg>
+                <b class="mu-val">расслаблены</b><small>мышцы</small><span>Тело</span>
+              </div>
+              <div class="dash-card dash-mind">
+                <span class="mind-ico">💭</span>
+                <b class="mi-val">Можно спокойно думать</b><span>Голова</span>
+              </div>
+            </div>
+          </div>
+          <p class="lab-explain" aria-live="polite">Сейчас тело в покое: работает «тормоз», и у организма есть силы на восстановление.</p>
+        </article>
+
+        <article class="lab" id="stress-response">
+          <div class="lab-head">
+            <h3>Стресс-реакция шаг за шагом</h3>
+            <p>Что происходит за доли секунды, когда мозг замечает опасность. Нажми «Запустить» и следи за сигналом.</p>
+          </div>
+
+          <div class="chain">
+            <div class="chain-step" data-step="0"><span class="cs-ico">👀</span><b>Глаза и уши</b><small>замечают что-то угрожающее</small></div>
+            <div class="chain-step" data-step="1"><span class="cs-ico">🚨</span><b>Миндалевидное тело</b><small>«датчик опасности» поднимает тревогу — ещё до того, как ты успел(а) всё обдумать</small></div>
+            <div class="chain-step" data-step="2"><span class="cs-ico">🎛️</span><b>Гипоталамус</b><small>«командный центр» включает газ — симпатическую систему</small></div>
+            <div class="chain-step fast" data-step="3"><span class="cs-ico">⚡</span><b>Адреналин</b><small>надпочечники выбрасывают его в кровь: сердце, дыхание, энергия — на максимум</small><em>за секунды</em></div>
+            <div class="chain-step slow" data-step="4"><span class="cs-ico">⏳</span><b>Кортизол</b><small>если опасность не уходит, включается второй контур (гипоталамус → гипофиз → надпочечники) и держит тело «в боевой готовности»</small><em>минуты и дольше</em></div>
+            <div class="chain-step calm" data-step="5"><span class="cs-ico">🌿</span><b>Тормоз</b><small>угроза прошла — кортизол снижается, парасимпатическая система успокаивает тело</small></div>
+          </div>
+
+          <div class="chain-controls">
+            <button class="btn btn-primary chain-play">▶ Запустить</button>
+            <button class="btn btn-ghost chronic-toggle" aria-pressed="false">🔁 А если стресс не заканчивается?</button>
+          </div>
+          <p class="lab-explain chain-text" aria-live="polite">Эта реакция досталась нам от предков: она помогала выжить рядом с хищниками. Мозг включает её и тогда, когда «хищник» — контрольная или ссора.</p>
+        </article>
+
+        <article class="lab" id="window">
+          <div class="lab-head">
+            <h3>Окно толерантности</h3>
+            <p>
+              Есть зона, в которой мы можем и чувствовать, и думать одновременно, — «окно толерантности».
+              Если нервная система перегружена, нас выбрасывает <b>вверх</b> (бей / беги: паника, злость) или <b>вниз</b> (замри: пустота, онемение).
+              Пусть события двигают шарик, а потом верни его в окно.
+            </p>
+          </div>
+          <div class="lab-grid window-grid">
+            <div class="wot">
+              <div class="wot-zone hyper"><b>⬆ Гипервозбуждение</b><small>бей / беги</small></div>
+              <div class="wot-zone mid"><b>Окно</b><small>я справляюсь</small></div>
+              <div class="wot-zone hypo"><b>⬇ Гиповозбуждение</b><small>замри / отключение</small></div>
+              <div class="wot-ball" role="img" aria-label="Твоё состояние"></div>
+            </div>
+            <div class="lab-controls">
+              <p class="ctrl-title">Что случилось:</p>
+              <div class="scene-btns">
+                <button class="wot-event" data-move="24">💥 Поссорились с другом</button>
+                <button class="wot-event" data-move="16">⏰ Три дедлайна сразу</button>
+                <button class="wot-event" data-move="12">😵 Не выспался(ась)</button>
+                <button class="wot-event" data-move="-28">🫥 Всего слишком много — я «выключаюсь»</button>
+              </div>
+              <p class="ctrl-title">Что помогает вернуться:</p>
+              <div class="scene-btns">
+                <button class="wot-tool" data-tool="breath">🌬 Медленный выдох</button>
+                <button class="wot-tool" data-tool="ground">👀 Назвать 5 вещей вокруг</button>
+                <button class="wot-tool" data-tool="move">🚶 Пройтись, подвигаться</button>
+                <button class="wot-tool" data-tool="talk">🫂 Написать близкому</button>
+              </div>
+              <label class="range-label" for="wot-res">Ресурсы — сон, еда, поддержка: <b class="wot-res-val">50</b>%</label>
+              <input type="range" id="wot-res" class="wot-res" min="0" max="100" value="50">
+              <p class="lab-tip">Чем больше ресурсов, тем шире окно. Поэтому в невыспанный день всё «бесит» быстрее.</p>
+            </div>
+          </div>
+          <p class="lab-explain wot-text" aria-live="polite">Ты в окне: можно чувствовать и при этом ясно думать.</p>
+        </article>
+
+            <li>StatPearls (NCBI): <a href="https://www.ncbi.nlm.nih.gov/books/NBK559138/" target="_blank" rel="noopener">Physiology, Homeostasis</a> и <a href="https://pubmed.ncbi.nlm.nih.gov/29939615/" target="_blank" rel="noopener">Physiology, Temperature Regulation</a></li>
+
+        <details class="sources">
+          <summary>📚 Источники модуля</summary>
+          <ul>
+            <li>StatPearls (NCBI): <a href="https://www.ncbi.nlm.nih.gov/books/NBK539845/" target="_blank" rel="noopener">Anatomy, Autonomic Nervous System</a> и <a href="https://pubmed.ncbi.nlm.nih.gov/31985934/" target="_blank" rel="noopener">Neuroanatomy, Parasympathetic Nervous System</a></li>
+            <li>Harvard Health Publishing: <a href="https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response" target="_blank" rel="noopener">Understanding the stress response</a></li>
+            <li>Zaccaro A. и др. (2018). How Breath-Control Can Change Your Life. <i>Frontiers in Human Neuroscience</i>, 12:353. <a href="https://pubmed.ncbi.nlm.nih.gov/30245619/" target="_blank" rel="noopener">PubMed</a></li>
+            <li>Siegel D. J. (1999). <i>The Developing Mind</i> — понятие «окна толерантности»; пояснение: <a href="https://www.psychologytools.com/resource/window-of-tolerance" target="_blank" rel="noopener">Psychology Tools</a></li>
+          </ul>
+        </details>
+      </section>
+
+
+      <section class="module" id="brainmod">
+        <header class="module-head">
+          <h2>🧠 Мозг: кто за что отвечает и как он меняется</h2>
+          <p>В мозге нет одного «центра эмоций». Разные части работают вместе — и связи между ними меняются всю жизнь.</p>
+        </header>
+
+        <!-- =========================================================
+             2.1 МОЗГ В РАЗРЕЗЕ — логика в js/deeper.js, блок [13]
+             Нажми на часть мозга, подпись или кнопку под рисунком.
+             ========================================================= -->
+        <article class="lab" id="brain">
+          <div class="lab-head">
+            <h3>Мозг в разрезе: что где находится</h3>
+            <p>Так выглядит мозг, если разрезать его ровно посередине, между полушариями. Нажми на любую часть — рядом появится, где она, что делает и как связана с чувствами.</p>
+          </div>
+
+          <div class="bx-grid">
+            <div class="bx-stage">
+              <svg viewBox="0 0 1080 680" class="bx-svg" role="img" aria-label="Мозг в разрезе, части можно нажимать">
+                <defs>
+                  <clipPath id="bx-cortex-clip">
+                    <path d="M110,360 C80,260 120,150 220,95 C300,52 420,40 520,62 C620,85 700,150 725,250 C745,330 720,400 680,430 C650,450 610,452 580,440 C560,470 520,478 495,462 L470,440 C455,470 430,500 395,505 C350,510 320,490 305,460 C280,450 250,445 220,440 C170,432 125,410 110,360 Z"/>
+                  </clipPath>
+                </defs>
+
+                <g transform="translate(130,10)">
+                  <!-- ДОЛИ КОРЫ (цветные зоны, обрезаны по контуру мозга) -->
+                  <g clip-path="url(#bx-cortex-clip)">
+                    <rect class="bx-base" x="0" y="0" width="800" height="600"/>
+                    <path class="bx-part" data-part="frontal"   d="M0,0 L445,0 L430,180 L330,330 L250,600 L0,600 Z"/>
+                    <path class="bx-part" data-part="parietal"  d="M445,0 L640,0 L600,130 L560,330 L430,180 Z"/>
+                    <path class="bx-part" data-part="occipital" d="M640,0 L800,0 L800,600 L520,600 L560,330 L600,130 Z"/>
+                    <path class="bx-part" data-part="temporal"  d="M300,430 L520,430 L520,600 L250,600 Z"/>
+                    <!-- белое вещество внутри: доли остаются цветной «каймой» коры -->
+                    <path class="bx-inner" d="M172,362 C150,285 182,196 256,150 C326,110 426,100 515,118 C600,138 655,190 670,262 C682,322 662,372 625,400 C590,420 540,428 500,426 L330,428 C270,426 202,405 172,362 Z"/>
+                    <!-- борозды и извилины -->
+                    <g class="bx-gyri">
+                      <path d="M150,170 C180,150 200,190 235,165 C260,150 280,180 300,160"/>
+                      <path d="M130,250 C165,230 190,270 225,245"/>
+                      <path d="M150,330 C180,315 205,345 240,325"/>
+                      <path d="M230,110 C255,95 275,125 300,105 C320,92 345,115 370,98"/>
+                      <path d="M390,80 C410,70 425,95 445,82"/>
+                      <path d="M470,90 C495,80 510,110 540,95 C560,86 580,110 600,100"/>
+                      <path d="M500,140 C520,128 535,155 560,142"/>
+                      <path d="M640,170 C660,190 650,215 680,230"/>
+                      <path d="M660,280 C680,300 670,330 700,345"/>
+                      <path d="M620,380 C640,395 660,385 680,405"/>
+                    </g>
+                  </g>
+                  <path class="bx-outline" d="M110,360 C80,260 120,150 220,95 C300,52 420,40 520,62 C620,85 700,150 725,250 C745,330 720,400 680,430 C650,450 610,452 580,440 C560,470 520,478 495,462 L470,440 C455,470 430,500 395,505 C350,510 320,490 305,460 C280,450 250,445 220,440 C170,432 125,410 110,360 Z"/>
+
+                  <!-- ВНУТРЕННИЕ ЧАСТИ -->
+                  <path class="bx-part bx-band" data-part="cingulate" d="M300,322 C222,300 226,196 315,170 C395,146 515,151 575,196 C624,233 614,300 568,320"/>
+                  <path class="bx-part bx-band" data-part="callosum"  d="M318,300 C262,288 262,226 320,206 C390,182 490,185 545,216 C580,237 575,280 548,290"/>
+                  <path class="bx-part bx-band" data-part="basal"     d="M352,300 C335,282 345,258 372,254 C420,248 470,250 512,268"/>
+                  <ellipse class="bx-part" data-part="thalamus"  cx="445" cy="292" rx="48" ry="30"/>
+                  <ellipse class="bx-part" data-part="accumbens" cx="330" cy="333" rx="14" ry="10"/>
+                  <ellipse class="bx-part" data-part="hypothalamus" cx="397" cy="342" rx="24" ry="14"/>
+                  <path class="bx-stalk" d="M392,354 L388,376"/>
+                  <circle class="bx-part" data-part="pituitary" cx="386" cy="386" r="11"/>
+                  <circle class="bx-part" data-part="pineal" cx="523" cy="318" r="9"/>
+
+                  <!-- ствол, спинной мозг, мозжечок -->
+                  <path class="bx-part" data-part="stem" d="M430,330 C455,320 490,322 505,340 L502,388 C524,402 526,446 503,466 L494,560 L452,560 L447,466 C424,446 424,404 442,390 Z"/>
+                  <path class="bx-part" data-part="cord" d="M452,560 L494,560 L488,640 C484,652 462,652 458,640 Z"/>
+                  <path class="bx-part" data-part="cerebellum" d="M520,470 C540,440 600,428 650,438 C700,450 725,490 712,530 C700,570 650,592 600,588 C555,584 525,560 518,530 C514,510 512,490 520,470 Z"/>
+                  <g class="bx-tree">
+                    <path d="M540,510 C575,505 600,500 640,480 M590,502 C605,485 615,470 615,455 M600,500 C625,505 650,515 680,510 M640,480 C655,470 675,470 690,480 M570,507 C590,530 615,545 650,555 M610,535 C620,555 640,570 660,575 M650,555 C670,550 690,540 700,525"/>
+                  </g>
+                  <g class="bx-folia">
+                    <path d="M535,470 C580,445 650,440 700,470"/>
+                    <path d="M705,520 C695,560 650,582 600,580"/>
+                  </g>
+
+                  <!-- медиальная височная часть: миндалина и гиппокамп -->
+                  <path class="bx-part bx-band" data-part="hippocampus" d="M352,470 C374,488 410,490 430,472 C438,464 438,454 434,446"/>
+                  <ellipse class="bx-part" data-part="amygdala" cx="336" cy="456" rx="17" ry="12"/>
+                </g>
+
+                <!-- ПОДПИСИ С ЛИНИЯМИ (на телефоне прячутся, там — кнопки снизу) -->
+                <g class="bx-labels">
+                  <g class="bx-label" data-part="frontal"><line x1="205" y1="140" x2="330" y2="210"/><text x="200" y="145" class="l">Лобная доля</text></g>
+                  <g class="bx-label" data-part="basal"><line x1="205" y1="230" x2="482" y2="266"/><text x="200" y="235" class="l">Базальные ганглии</text></g>
+                  <g class="bx-label" data-part="accumbens"><line x1="205" y1="290" x2="460" y2="343"/><text x="200" y="295" class="l">Прилежащее ядро</text></g>
+                  <g class="bx-label" data-part="hypothalamus"><line x1="205" y1="350" x2="527" y2="352"/><text x="200" y="355" class="l">Гипоталамус</text></g>
+                  <g class="bx-label" data-part="pituitary"><line x1="205" y1="410" x2="516" y2="396"/><text x="200" y="415" class="l">Гипофиз</text></g>
+                  <g class="bx-label" data-part="amygdala"><line x1="205" y1="465" x2="452" y2="465"/><text x="200" y="470" class="l">Миндалевидное тело</text></g>
+                  <g class="bx-label" data-part="temporal"><line x1="205" y1="525" x2="450" y2="505"/><text x="200" y="530" class="l">Височная доля</text></g>
+                  <g class="bx-label" data-part="hippocampus"><line x1="205" y1="590" x2="525" y2="496"/><text x="200" y="595" class="l">Гиппокамп</text></g>
+
+                  <g class="bx-label" data-part="cingulate"><line x1="880" y1="60" x2="580" y2="158"/><text x="885" y="65">Поясная извилина</text></g>
+                  <g class="bx-label" data-part="callosum"><line x1="880" y1="120" x2="610" y2="200"/><text x="885" y="125">Мозолистое тело</text></g>
+                  <g class="bx-label" data-part="parietal"><line x1="880" y1="180" x2="700" y2="120"/><text x="885" y="185">Теменная доля</text></g>
+                  <g class="bx-label" data-part="thalamus"><line x1="880" y1="245" x2="600" y2="302"/><text x="885" y="250">Таламус</text></g>
+                  <g class="bx-label" data-part="occipital"><line x1="880" y1="305" x2="805" y2="320"/><text x="885" y="310">Затылочная доля</text></g>
+                  <g class="bx-label" data-part="pineal"><line x1="880" y1="365" x2="653" y2="328"/><text x="885" y="370">Эпифиз</text></g>
+                  <g class="bx-label" data-part="cerebellum"><line x1="880" y1="470" x2="790" y2="510"/><text x="885" y="475">Мозжечок</text></g>
+                  <g class="bx-label" data-part="stem"><line x1="880" y1="550" x2="618" y2="455"/><text x="885" y="555">Ствол мозга</text></g>
+                  <g class="bx-label" data-part="cord"><line x1="880" y1="625" x2="620" y2="625"/><text x="885" y="630">Спинной мозг</text></g>
+                </g>
+              </svg>
+              <!-- Кнопки со всеми частями — удобно на телефоне -->
+              <div class="bx-chips"></div>
+            </div>
+
+            <div class="info-panel bx-panel" aria-live="polite">
+              <span class="ip-tag">Нажми на часть мозга</span>
+              <h3 class="ip-title">17 частей — одна команда</h3>
+              <p class="ip-text">Любое чувство, мысль или движение — это совместная работа многих частей мозга сразу.</p>
+              <div class="bx-where" hidden></div>
+              <div class="lobe-feel bx-feel" hidden></div>
+            </div>
+          </div>
+
+          <div class="chain-controls">
+            <button class="btn btn-ghost bx-stress" aria-pressed="false">😰 Мозг в стрессе</button>
+          </div>
+          <p class="lab-explain bx-stress-text" hidden aria-live="polite">В стрессе миндалевидное тело и гипоталамус (с гипофизом) работают на полную — запускается выброс гормонов стресса. А префронтальная кора в лобной доле и гиппокамп работают хуже: поэтому в панике трудно спокойно думать и потом бывает сложно вспомнить детали. Когда опасность проходит, баланс возвращается.</p>
+        </article>
+
+
+        <!-- =========================================================
+             2.2 ДОЛИ МОЗГА (вид сбоку) — логика в js/deeper.js, блок [10]
+             ========================================================= -->
+        <article class="lab" id="lobes">
+          <div class="lab-head">
+            <h3>Доли мозга: вид сбоку</h3>
+            <p>Кора мозга делится на четыре доли, а под ними лежат мозжечок и ствол. Нажми на любую часть, чтобы узнать, за что она отвечает и как связана с чувствами.</p>
+          </div>
+          <div class="lab-grid lobes-grid">
+            <div class="lobes-stage">
+              <svg viewBox="0 0 600 450" class="lobes-svg" role="img" aria-label="Мозг сбоку, доли можно нажимать">
+                <path class="lobe" data-lobe="frontal" tabindex="0" role="button" aria-label="Лобная доля"
+                      d="M70,250 C55,170 95,85 190,55 C230,43 262,40 290,42 L300,190 C250,205 200,225 165,262 C130,272 95,270 70,250 Z"/>
+                <path class="lobe" data-lobe="parietal" tabindex="0" role="button" aria-label="Теменная доля"
+                      d="M290,42 C370,40 450,70 490,130 L400,200 L300,190 Z"/>
+                <path class="lobe" data-lobe="occipital" tabindex="0" role="button" aria-label="Затылочная доля"
+                      d="M490,130 C530,180 540,240 520,285 C495,300 465,300 440,290 L400,200 Z"/>
+                <path class="lobe" data-lobe="temporal" tabindex="0" role="button" aria-label="Височная доля"
+                      d="M165,262 C200,225 250,205 300,190 L400,200 L440,290 C400,315 330,330 260,325 C210,320 175,300 165,262 Z"/>
+                <path class="lobe" data-lobe="cerebellum" tabindex="0" role="button" aria-label="Мозжечок"
+                      d="M405,312 C435,300 480,298 515,295 C532,330 505,372 455,374 C415,374 392,346 405,312 Z"/>
+                <path class="lobe" data-lobe="stem" tabindex="0" role="button" aria-label="Ствол мозга"
+                      d="M332,318 C346,330 362,330 374,322 L382,402 C372,414 346,414 338,402 Z"/>
+                <!-- извилины для красоты (на них нельзя нажать) -->
+                <g class="lobe-gyri" aria-hidden="true">
+                  <path d="M120,150 C150,130 170,160 200,140"/>
+                  <path d="M110,210 C140,190 175,215 210,195"/>
+                  <path d="M200,95 C225,85 240,110 268,96"/>
+                  <path d="M330,80 C360,70 380,100 420,90"/>
+                  <path d="M330,140 C360,125 390,150 430,138"/>
+                  <path d="M460,180 C480,200 500,190 512,215"/>
+                  <path d="M240,270 C280,255 320,280 380,262"/>
+                  <path d="M420,330 C450,320 480,340 505,325"/>
+                  <path d="M415,350 C445,342 475,360 498,348"/>
+                </g>
+                <g class="lobe-labels" aria-hidden="true">
+                  <text x="175" y="170">лобная</text>
+                  <text x="385" y="115">теменная</text>
+                  <text x="478" y="235">затылочная</text>
+                  <text x="300" y="275">височная</text>
+                  <text x="458" y="345">мозжечок</text>
+                  <text x="357" y="440" class="out">ствол</text>
+                </g>
+              </svg>
+              <p class="lab-tip">Человек смотрит влево: лоб слева, затылок справа.</p>
+            </div>
+            <div class="info-panel lobe-panel" aria-live="polite">
+              <span class="ip-tag">Нажми на часть мозга</span>
+              <h3 class="ip-title">Мозг — это команда</h3>
+              <p class="ip-text">Ни одна доля не работает в одиночку: любая мысль, движение или чувство — совместная работа многих зон.</p>
+              <div class="lobe-feel" hidden></div>
+            </div>
+          </div>
+        </article>
+
+
+               <!-- =========================================================
+             2.3 НЕЙРОН И СИНАПС — логика в js/deeper.js, блок [11]
+             ========================================================= -->
+        <article class="lab" id="synapse">
+          <div class="lab-head">
+            <h3>Нейрон и синапс: как клетки мозга «разговаривают»</h3>
+            <p>По нейрону сигнал бежит как электрический импульс. А на стыке с другим нейроном, в <b>синапсе</b>, он превращается в химию: молекулы-нейромедиаторы перелетают через щель и «стучатся» в рецепторы. Выбери нейромедиатор и нажми «Отправить сигнал».</p>
+          </div>
+
+          <div class="nt-picks">
+            <button class="plast-pick active" data-nt="serotonin">Серотонин</button>
+            <button class="plast-pick" data-nt="dopamine">Дофамин</button>
+            <button class="plast-pick" data-nt="gaba">ГАМК</button>
+            <button class="plast-pick" data-nt="glutamate">Глутамат</button>
+            <button class="plast-pick" data-nt="noradrenaline">Норадреналин</button>
+          </div>
+
+          <div class="syn-grid">
+            <!-- 1. НЕЙРОН -->
+            <figure class="syn-panel">
+              <figcaption>1. Нейрон: импульс бежит по аксону</figcaption>
+              <svg viewBox="0 0 560 250" class="neuron-svg" role="img" aria-label="Строение нейрона">
+                <!-- дендриты: толстые ветви, потом тоньше и тоньше -->
+                <g class="dend d1">
+                  <path d="M100,112 C80,90 70,72 52,50 M96,104 C96,80 102,60 98,34 M112,104 C120,82 132,66 150,48 M90,124 C66,122 44,118 20,110 M94,136 C72,150 54,166 34,186 M108,142 C108,166 104,186 100,210 M122,140 C134,160 146,176 160,198"/>
+                </g>
+                <g class="dend d2">
+                  <path d="M70,74 C58,72 46,74 34,70 M64,64 C62,52 64,42 58,30 M99,58 C88,50 82,42 78,30 M100,62 C110,52 116,44 118,32 M132,66 C142,64 152,66 164,62 M140,58 C138,46 140,36 136,24 M44,118 C38,108 32,100 22,92 M40,118 C34,128 26,134 14,138 M56,164 C44,164 32,168 20,168 M50,170 C52,182 50,192 54,204 M104,186 C94,194 88,202 82,214 M106,190 C114,198 118,206 120,220 M146,176 C158,176 168,178 180,174 M150,182 C150,194 152,204 148,216"/>
+                </g>
+                <g class="dend d3">
+                  <path d="M34,70 L24,62 M34,70 L28,80 M58,30 L52,20 M58,30 L66,22 M78,30 L72,20 M118,32 L114,20 M118,32 L126,24 M164,62 L174,54 M164,62 L172,70 M136,24 L130,14 M136,24 L144,16 M22,92 L14,84 M14,138 L6,134 M14,138 L10,148 M20,168 L10,164 M54,204 L48,214 M54,204 L62,212 M82,214 L76,224 M120,220 L114,230 M120,220 L128,228 M180,174 L190,168 M180,174 L188,182 M148,216 L142,226 M148,216 L156,224"/>
+                </g>
+                <!-- тело клетки с ядром -->
+                <path class="soma" d="M84,104 C92,92 120,90 132,104 C142,112 150,118 158,122 C150,128 142,132 134,142 C124,156 96,156 88,144 C78,134 74,116 84,104 Z"/>
+                <circle class="nucleus" cx="110" cy="124" r="13"/>
+                <circle class="nucleolus" cx="113" cy="121" r="4"/>
+                <!-- аксон -->
+                <line class="axon" x1="156" y1="124" x2="452" y2="124"/>
+                <g class="myelin">
+                  <rect x="176" y="112" width="50" height="24" rx="12"/>
+                  <rect x="238" y="112" width="50" height="24" rx="12"/>
+                  <rect x="300" y="112" width="50" height="24" rx="12"/>
+                  <rect x="362" y="112" width="50" height="24" rx="12"/>
+                  <ellipse class="schwann" cx="201" cy="124" rx="7" ry="4.5"/>
+                  <ellipse class="schwann" cx="263" cy="124" rx="7" ry="4.5"/>
+                  <ellipse class="schwann" cx="325" cy="124" rx="7" ry="4.5"/>
+                  <ellipse class="schwann" cx="387" cy="124" rx="7" ry="4.5"/>
+                </g>
+                <!-- окончания аксона -->
+                <g class="terminals">
+                  <path d="M452,124 C468,112 478,98 494,84 M480,100 C494,100 504,98 516,94 M452,124 C472,126 488,132 508,138 M490,132 C500,146 506,158 512,172 M452,124 C462,142 468,160 470,182 M494,84 C500,74 504,66 512,58"/>
+                  <circle cx="512" cy="58" r="6"/><circle cx="518" cy="94" r="6"/><circle cx="510" cy="138" r="6"/>
+                  <circle cx="513" cy="175" r="6"/><circle cx="470" cy="186" r="6"/>
+                </g>
+                <circle class="ap" cx="156" cy="124" r="8"/>
+                <!-- подписи -->
+                <g class="n-labels">
+                  <line x1="34" y1="16" x2="54" y2="42"/><text x="4" y="10" class="start">дендриты</text>
+                  <line x1="150" y1="96" x2="200" y2="40"/><text x="200" y="34" class="start">тело клетки</text>
+                  <line x1="104" y1="132" x2="70" y2="240"/><text x="4" y="246" class="start">ядро</text>
+                  <line x1="232" y1="124" x2="232" y2="90"/><text x="232" y="84">перехват Ранвье</text>
+                  <line x1="325" y1="136" x2="325" y2="176"/><text x="325" y="190">миелин —</text><text x="325" y="204">клетки Шванна</text>
+                  <line x1="420" y1="124" x2="420" y2="166"/><text x="420" y="180">аксон</text>
+                  <line x1="500" y1="70" x2="480" y2="34"/><text x="480" y="28">окончания аксона</text>
+                </g>
+              </svg>
+            </figure>
+
+            <!-- 2. СИНАПС -->
+            <figure class="syn-panel">
+              <figcaption>2. Синапс крупным планом</figcaption>
+              <svg viewBox="0 0 520 340" class="synapse-svg" role="img" aria-label="Строение синапса">
+                <!-- отправляющее окончание -->
+                <path class="pre" d="M205,0 L295,0 C296,40 330,52 360,80 C396,114 396,170 362,196 C332,214 302,220 250,220 C198,220 168,214 138,196 C104,170 104,114 140,80 C170,52 204,40 205,0 Z"/>
+                <!-- митохондрия -->
+                <g class="mito">
+                  <ellipse cx="300" cy="62" rx="28" ry="13"/>
+                  <path d="M278,62 C283,54 288,70 293,62 C298,54 303,70 308,62 C313,54 318,70 322,62"/>
+                </g>
+                <!-- пузырьки с нейромедиатором -->
+                <g class="vesicles">
+                  <g class="ves"><circle class="v" cx="190" cy="118" r="17"/><circle class="d" cx="184" cy="113" r="3"/><circle class="d" cx="195" cy="114" r="3"/><circle class="d" cx="189" cy="124" r="3"/><circle class="d" cx="198" cy="123" r="3"/></g>
+                  <g class="ves"><circle class="v" cx="250" cy="100" r="17"/><circle class="d" cx="244" cy="95" r="3"/><circle class="d" cx="255" cy="96" r="3"/><circle class="d" cx="249" cy="106" r="3"/><circle class="d" cx="258" cy="105" r="3"/></g>
+                  <g class="ves"><circle class="v" cx="310" cy="120" r="17"/><circle class="d" cx="304" cy="115" r="3"/><circle class="d" cx="315" cy="116" r="3"/><circle class="d" cx="309" cy="126" r="3"/><circle class="d" cx="318" cy="125" r="3"/></g>
+                  <g class="ves"><circle class="v" cx="220" cy="166" r="17"/><circle class="d" cx="214" cy="161" r="3"/><circle class="d" cx="225" cy="162" r="3"/><circle class="d" cx="219" cy="172" r="3"/><circle class="d" cx="228" cy="171" r="3"/></g>
+                  <g class="ves"><circle class="v" cx="284" cy="170" r="17"/><circle class="d" cx="278" cy="165" r="3"/><circle class="d" cx="289" cy="166" r="3"/><circle class="d" cx="283" cy="176" r="3"/><circle class="d" cx="292" cy="175" r="3"/></g>
+                </g>
+                <!-- кальциевые каналы и насосы обратного захвата на мембране -->
+                <rect class="ca-ch" x="196" y="210" width="9" height="16" rx="4"/>
+                <rect class="ca-ch" x="296" y="210" width="9" height="16" rx="4"/>
+                <circle class="transporter" cx="150" cy="202" r="9"/>
+                <circle class="transporter" cx="350" cy="202" r="9"/>
+                <!-- принимающий нейрон -->
+                <path class="post" d="M100,340 L100,264 C100,250 400,250 400,264 L400,340 Z"/>
+                <g class="psd">
+                  <path d="M150,280 C180,272 200,296 230,284 C260,272 280,298 320,284 C340,278 350,290 360,286"/>
+                  <path d="M170,300 C200,292 230,316 270,302 C300,292 320,312 340,304"/>
+                </g>
+                <g class="receptors"></g>
+                <g class="mols"></g>
+                <!-- подписи слева -->
+                <g class="s-labels">
+                  <line x1="62" y1="56" x2="272" y2="60"/><text x="2" y="52" class="start">митохондрия</text><text x="2" y="66" class="start small">(энергия)</text>
+                  <line x1="72" y1="118" x2="172" y2="118"/><text x="2" y="114" class="start">пузырёк с</text><text x="2" y="128" class="start">медиатором</text>
+                  <line x1="74" y1="196" x2="141" y2="202"/><text x="2" y="186" class="start">насос</text><text x="2" y="200" class="start">обратного</text><text x="2" y="214" class="start">захвата</text>
+                  <line x1="66" y1="236" x2="196" y2="220"/><text x="2" y="240" class="start">Ca²⁺-канал</text>
+                  <line x1="66" y1="290" x2="168" y2="254"/><text x="2" y="294" class="start">рецептор</text>
+                </g>
+                <!-- скобки справа -->
+                <g class="s-brace">
+                  <path d="M404,6 C414,6 414,16 414,30 L414,100 C414,108 418,112 424,112 C418,112 414,116 414,124 L414,200 C414,212 410,214 404,214"/>
+                  <text x="430" y="104" class="start">нервное</text><text x="430" y="118" class="start">окончание</text>
+                  <path d="M404,222 C410,222 412,226 412,230 L412,234 C412,236 416,238 420,238 C416,238 412,240 412,242 L412,246 C412,250 410,252 404,252"/>
+                  <text x="428" y="234" class="start">синаптическая</text><text x="428" y="248" class="start">щель</text>
+                  <path d="M404,262 C414,262 414,272 414,284 L414,292 C414,298 418,300 424,300 C418,300 414,302 414,308 L414,322 C414,332 410,336 404,336"/>
+                  <text x="430" y="296" class="start">принимающий</text><text x="430" y="310" class="start">нейрон</text>
+                </g>
+              </svg>
+            </figure>
+          </div>
+
+          <div class="syn-controls">
+            <label class="check"><input type="checkbox" class="myelin-toggle" checked> Миелиновая оболочка</label>
+            <div class="syn-range">
+              <label class="range-label" for="reuptake">Обратный захват («насосы»): <b class="reup-val">обычный</b></label>
+              <input type="range" id="reuptake" class="reuptake" min="1" max="3" value="2">
+            </div>
+            <div class="plast-meter">
+              <span>Сигнал в принимающем нейроне</span>
+              <div class="meter"><i class="meter-fill syn-meter" style="width: 0%"></i></div>
+              <b class="syn-val">0%</b>
+            </div>
+          </div>
+          <div class="chain-controls">
+            <button class="btn btn-primary syn-fire">⚡ Отправить сигнал</button>
+          </div>
+
+          <div class="info-panel nt-panel" aria-live="polite">
+            <span class="ip-tag">нейромедиатор</span>
+            <h3 class="ip-title"></h3>
+            <p class="ip-text"></p>
+          </div>
+          <p class="lab-explain syn-text" aria-live="polite">Нажми «Отправить сигнал» и посмотри, что происходит.</p>
+        </article>
+
+
+        <!-- =========================================================
+             1.4 РАВНОВЕСИЕ (ГОМЕОСТАЗ) — логика в js/deeper.js, блок [12]
+             ========================================================= -->
+        <article class="lab" id="homeostasis">
+          <div class="lab-head">
+            <h3>Равновесие: как тело само возвращается в норму</h3>
+            <p>Организм всё время держит важные показатели в узких рамках — это называется <b>гомеостаз</b>. Работает он по принципу <b>отрицательной обратной связи</b>: что-то отклонилось — тело делает противоположное и возвращается к «точке настройки». Попробуй сбить равновесие.</p>
+          </div>
+          <div class="homeo-tabs">
+            <button class="plast-pick active" data-mode="temp">🌡 Температура тела</button>
+            <button class="plast-pick" data-mode="cort">⏳ Гормон стресса кортизол</button>
+          </div>
+          <div class="lab-grid homeo-grid">
+            <div class="homeo-left">
+              <div class="homeo-readout">
+                <span class="hr-big">36.6</span><span class="hr-unit">°C</span>
+                <span class="hr-state">норма</span>
+              </div>
+              <svg viewBox="0 0 360 170" class="homeo-chart" role="img" aria-label="График показателя">
+                <rect class="h-band" x="0" y="0" width="360" height="0"/>
+                <line class="h-set" x1="0" y1="85" x2="360" y2="85"/>
+                <polyline class="h-line" points=""/>
+              </svg>
+              <div class="scene-btns homeo-btns"></div>
+              <label class="check"><input type="checkbox" class="fb-toggle" checked> Обратная связь работает</label>
+              <label class="check chronic-wrap" hidden><input type="checkbox" class="chronic-cort"> Стресс не заканчивается (неделями)</label>
+            </div>
+            <div class="loop-wrap">
+              <p class="ctrl-title">Петля обратной связи</p>
+              <div class="fb-loop"></div>
+              <p class="ctrl-title">Что делает тело</p>
+              <div class="effectors"></div>
+            </div>
+          </div>
+          <p class="lab-explain homeo-text" aria-live="polite"></p>
+        </article>
+            <li>StatPearls: <a href="https://www.ncbi.nlm.nih.gov/books/NBK537247/" target="_blank" rel="noopener">Neuroanatomy, Cerebral Cortex</a> — доли мозга</li>
+            <li>NIMH: <a href="https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know" target="_blank" rel="noopener">The Teen Brain: 7 Things to Know</a></li>
+            <li>StatPearls: <a href="https://www.ncbi.nlm.nih.gov/books/NBK539894/" target="_blank" rel="noopener">Physiology, Neurotransmitters</a> и <a href="https://www.ncbi.nlm.nih.gov/books/NBK551652/" target="_blank" rel="noopener">Physiology, Nerve</a> (миелин)</li>
+            <li>Moncrieff J. и др. (2022). The serotonin theory of depression. <i>Molecular Psychiatry</i>. <a href="https://pubmed.ncbi.nlm.nih.gov/35854107/" target="_blank" rel="noopener">PubMed</a>; критический ответ других учёных (2023): <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10618084/" target="_blank" rel="noopener">PMC10618084</a></li>
+
+        <details class="sources">
+          <summary>📚 Источники модуля</summary>
+          <ul>
+            <li>Harvard Health Publishing: <a href="https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response" target="_blank" rel="noopener">Understanding the stress response</a> — роль миндалевидного тела и гипоталамуса</li>
+            <li>Hebb D. O. (1949). <i>The Organization of Behavior</i> — правило «нейроны, которые срабатывают вместе, связываются вместе»; объяснение для школьников: <a href="https://frontiersin.org/articles/10.3389/frym.2025.1425512/pdf" target="_blank" rel="noopener">Frontiers for Young Minds</a></li>
+            <li>Обзор пластичности мозга: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5193480/" target="_blank" rel="noopener">PMC5193480</a></li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="module" id="emotions">
+        <header class="module-head">
+          <h2>💗 Эмоции и тело</h2>
+          <p>Эмоции — это сигналы. Каждая для чего-то нужна, у каждой есть сила, и каждую можно почувствовать в теле.</p>
+        </header>
+
+        <article class="lab explorer-lab" id="bodymap">
+          <div class="lab-head">
+            <h3>Где эмоции живут в теле</h3>
+            <p>Выбери чувство и посмотри, где люди чаще всего его ощущают: тёплое — ощущение сильнее, синее — тело «затихает».</p>
+          </div>
+
+          <div class="emo-chips reveal">
+            <button class="emo-chip" data-emo="anxiety">😟 Тревога</button>
+            <button class="emo-chip" data-emo="fear">😨 Страх</button>
+            <button class="emo-chip" data-emo="anger">😠 Злость</button>
+            <button class="emo-chip" data-emo="sadness">😢 Грусть</button>
+            <button class="emo-chip" data-emo="shame">😳 Стыд</button>
+            <button class="emo-chip" data-emo="empty">🫥 Опустошённость</button>
+            <button class="emo-chip" data-emo="joy">😊 Радость</button>
+            <button class="emo-chip" data-emo="love">🥰 Любовь</button>
+          </div>
+
+          <div class="explorer-grid body-grid">
+            <div class="body-stage reveal">
+              <svg class="body-map" viewBox="0 0 300 560" role="img" aria-label="Силуэт человека, на котором подсвечиваются ощущения">
+                <defs>
+                  <radialGradient id="hot" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="#FFE08A"/>
+                    <stop offset="45%" stop-color="#FF8A5C"/>
+                    <stop offset="100%" stop-color="#E0457B" stop-opacity="0.15"/>
+                  </radialGradient>
+                  <radialGradient id="cold" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="#BFE9FF"/>
+                    <stop offset="60%" stop-color="#4C8FD6"/>
+                    <stop offset="100%" stop-color="#2B5EA8" stop-opacity="0.15"/>
+                  </radialGradient>
+                </defs>
+
+                <g class="bm-base">
+                  <ellipse cx="150" cy="70" rx="42" ry="50"/>
+                  <rect x="134" y="114" width="32" height="34" rx="12"/>
+                  <rect x="94" y="142" width="112" height="96" rx="34"/>
+                  <rect x="100" y="228" width="100" height="92" rx="28"/>
+                  <rect x="58" y="150" width="34" height="150" rx="17" transform="rotate(8 75 150)"/>
+                  <rect x="208" y="150" width="34" height="150" rx="17" transform="rotate(-8 225 150)"/>
+                  <circle cx="62" cy="312" r="18"/>
+                  <circle cx="238" cy="312" r="18"/>
+                  <rect x="104" y="306" width="42" height="216" rx="20"/>
+                  <rect x="154" y="306" width="42" height="216" rx="20"/>
+                </g>
+
+                <g class="bm-heat" data-part="head"><ellipse cx="150" cy="58" rx="40" ry="38"/></g>
+                <g class="bm-heat" data-part="face"><ellipse cx="128" cy="84" rx="14" ry="11"/><ellipse cx="172" cy="84" rx="14" ry="11"/></g>
+                <g class="bm-heat" data-part="throat"><ellipse cx="150" cy="132" rx="18" ry="18"/></g>
+                <g class="bm-heat" data-part="chest"><ellipse cx="150" cy="186" rx="56" ry="48"/></g>
+                <g class="bm-heat" data-part="stomach"><ellipse cx="150" cy="268" rx="46" ry="42"/></g>
+                <g class="bm-heat" data-part="arms">
+                  <rect x="58" y="150" width="34" height="150" rx="17" transform="rotate(8 75 150)"/>
+                  <rect x="208" y="150" width="34" height="150" rx="17" transform="rotate(-8 225 150)"/>
+                  <circle cx="62" cy="312" r="20"/>
+                  <circle cx="238" cy="312" r="20"/>
+                </g>
+                <g class="bm-heat" data-part="legs">
+                  <rect x="104" y="306" width="42" height="216" rx="20"/>
+                  <rect x="154" y="306" width="42" height="216" rx="20"/>
+                </g>
+              </svg>
+              <div class="bm-legend">
+                <span><i class="lg-hot"></i> ощущается сильнее</span>
+                <span><i class="lg-cold"></i> тело «затихает»</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="info-panel reveal" aria-live="polite">
+                <span class="ip-tag">Выбери эмоцию</span>
+                <h3 class="ip-title">Тело говорит раньше слов</h3>
+                <p class="ip-text">Иногда мы сначала замечаем ощущение — комок в горле, жар в щеках — и только потом понимаем, что чувствуем. Выбери эмоцию выше.</p>
+                <div class="ip-block" hidden>
+                  <b>Что можно сделать</b>
+                  <p class="ip-help"></p>
+                </div>
+                <div class="ip-links"></div>
+                <p class="ip-note">
+                  Карта упрощена по исследованию «Bodily maps of emotions» (Нумменмаа и коллеги, PNAS, 2014):
+                  701 участник отмечал на силуэте, где чувствует разные эмоции.
+                  У каждого человека ощущения могут быть своими.
+                  <a href="https://pubmed.ncbi.nlm.nih.gov/24379370/" target="_blank" rel="noopener">Источник ↗</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="lab" id="wheel">
+          <div class="lab-head">
+            <h3>Колесо эмоций</h3>
+            <p>
+              Психолог Роберт Плутчик описал 8 базовых эмоций. Ближе к центру — сильнее, к краю — слабее.
+              Нажми на лепесток, чтобы узнать, зачем нужна эмоция. Включи «смешать» и выбери два соседних лепестка.
+            </p>
+          </div>
+          <div class="lab-grid wheel-grid">
+            <div class="wheel-stage">
+              <svg viewBox="-170 -170 340 340" class="wheel-svg" role="img" aria-label="Колесо эмоций Плутчика"></svg>
+              <button class="btn btn-ghost mix-toggle" aria-pressed="false">🎨 Смешать две эмоции</button>
+            </div>
+            <div class="info-panel wheel-panel" aria-live="polite">
+              <span class="ip-tag">Нажми на лепесток</span>
+              <h3 class="ip-title">Все эмоции нужны</h3>
+              <p class="ip-text">Даже неприятные: страх защищает, злость охраняет границы, грусть помогает пережить потерю и позвать поддержку.</p>
+              <div class="wheel-scale" hidden></div>
+              <p class="ip-note">Назвать чувство точно — уже первый шаг к тому, чтобы с ним справиться.</p>
+            </div>
+          </div>
+        </article>
+
+        <details class="sources">
+          <summary>📚 Источники модуля</summary>
+          <ul>
+            <li>Nummenmaa L., Glerean E., Hari R., Hietanen J. K. (2014). Bodily maps of emotions. <i>PNAS</i>, 111(2), 646–651. <a href="https://pubmed.ncbi.nlm.nih.gov/24379370/" target="_blank" rel="noopener">PubMed</a></li>
+            <li>Plutchik R. (1980). <i>Emotion: A Psychoevolutionary Synthesis</i>; кратко о модели: <a href="https://en.wikipedia.org/wiki/Robert_Plutchik" target="_blank" rel="noopener">Robert Plutchik</a></li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="module" id="thoughts">
+        <header class="module-head">
+          <h2>💭 Мысли и чувства</h2>
+          <p>
+            Когнитивно-поведенческая терапия (КПТ) — один из самых изученных видов психотерапии.
+            Её главная идея: чувствуем мы не только из-за <i>событий</i>, но и из-за того, <i>как мы их объясняем</i>.
+          </p>
+        </header>
+
+        <article class="lab" id="cbt">
+          <div class="lab-head">
+            <h3>Треугольник «мысли — чувства — поступки»</h3>
+            <p>Выбери ситуацию, а потом одну из двух мыслей. Посмотри, как меняется всё остальное.</p>
+          </div>
+          <div class="cbt-situations">
+            <button class="cbt-sit active" data-sit="0">📱 Друг не отвечает уже 3 часа</button>
+            <button class="cbt-sit" data-sit="1">📉 Получил(а) плохую оценку</button>
+            <button class="cbt-sit" data-sit="2">😶 Одноклассники засмеялись, когда я вошёл(ла)</button>
+          </div>
+          <div class="cbt-thoughts">
+            <button class="cbt-th" data-th="0"></button>
+            <button class="cbt-th" data-th="1"></button>
+          </div>
+          <div class="cbt-triangle">
+            <svg viewBox="0 0 600 420" class="tri-svg" aria-hidden="true">
+              <path class="tri-line" d="M300 70 L520 350 L80 350 Z"/>
+              <circle class="tri-pulse" r="9" cx="0" cy="0"><animateMotion dur="3.2s" repeatCount="indefinite" path="M300 70 L520 350 L80 350 Z"/></circle>
+            </svg>
+            <div class="tri-node n-th"><b>💭 Мысль</b><span class="t-th">Выбери мысль выше</span></div>
+            <div class="tri-node n-fe"><b>💗 Чувства и тело</b><span class="t-fe">…</span></div>
+            <div class="tri-node n-be"><b>🏃 Поступок</b><span class="t-be">…</span></div>
+          </div>
+          <div class="cbt-check" hidden>
+            <b>Как проверить мысль:</b>
+            <ul>
+              <li>Какие есть доказательства <i>за</i> и <i>против</i>?</li>
+              <li>Как ещё можно это объяснить?</li>
+              <li>Что бы я сказал(а) другу в такой же ситуации?</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="lab" id="traps">
+          <div class="lab-head">
+            <h3>Ловушки мышления</h3>
+            <p>Мозг любит короткие пути, и иногда они ведут не туда. Угадай, какая ловушка спряталась в мысли.</p>
+          </div>
+          <div class="trap-game">
+            <div class="trap-progress"><span class="trap-num">1</span> / <span class="trap-total">6</span> · угадано: <b class="trap-score">0</b></div>
+            <p class="trap-thought">«…»</p>
+            <div class="trap-options"></div>
+            <div class="trap-feedback" hidden aria-live="polite"></div>
+            <button class="btn btn-primary trap-next" hidden>Дальше →</button>
+          </div>
+        </article>
+
+        <article class="lab" id="avoidance">
+          <div class="lab-head">
+            <h3>Ловушка избегания</h3>
+            <p>
+              Когда страшно, хочется избежать: не идти, не отвечать, не пробовать. Сразу становится легче —
+              но мозг не узнаёт, что было не так опасно, и в следующий раз тревога сильнее.
+              Сравни два пути: нажимай кнопки и смотри на график.
+            </p>
+          </div>
+          <div class="lab-grid avoid-grid">
+            <div class="avoid-loop">
+              <div class="loop-step" data-i="0">😟 Страшно</div>
+              <div class="loop-step" data-i="1">🙈 Избегаю</div>
+              <div class="loop-step" data-i="2">😮‍💨 Сразу легче</div>
+              <div class="loop-step" data-i="3">📈 В следующий раз страшнее</div>
+              <span class="loop-arrow">↻</span>
+            </div>
+            <div class="avoid-chart-wrap">
+              <svg viewBox="0 0 360 220" class="avoid-chart" role="img" aria-label="График тревоги по попыткам">
+                <line x1="40" y1="190" x2="350" y2="190" class="axis"/>
+                <line x1="40" y1="20" x2="40" y2="190" class="axis"/>
+                <text x="8" y="28" class="ax-t">100</text><text x="18" y="194" class="ax-t">0</text>
+                <text x="195" y="214" text-anchor="middle" class="ax-t">попытки →</text>
+                <polyline class="line-avoid" points=""/>
+                <polyline class="line-face" points=""/>
+              </svg>
+              <div class="avoid-legend"><span class="lg-a">● избегаю</span><span class="lg-f">● маленькие шаги</span></div>
+            </div>
+          </div>
+          <div class="chain-controls">
+            <button class="btn btn-ghost avoid-btn">🙈 Опять избежать</button>
+            <button class="btn btn-primary face-btn">🪜 Сделать маленький шаг</button>
+            <button class="btn btn-ghost avoid-reset">Сначала</button>
+          </div>
+          <p class="lab-explain avoid-text" aria-live="polite">Например, страшно отвечать у доски. Нажимай кнопки — каждая точка на графике это одна попытка.</p>
+          <p class="lab-tip">Если страх очень сильный (панические атаки, ОКР, последствия травмы), шаги лучше делать вместе со специалистом — так безопаснее и работает лучше.</p>
+        </article>
+
+        <details class="sources">
+          <summary>📚 Источники модуля</summary>
+          <ul>
+            <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK470241/" target="_blank" rel="noopener">Cognitive Behavior Therapy</a>. StatPearls (NCBI)</li>
+            <li>Beck A. T. — когнитивная модель; о «ловушках мышления»: <a href="https://www.psychologytools.com/resource/unhelpful-thinking-styles/" target="_blank" rel="noopener">Psychology Tools</a>, <a href="https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/unhelpful-thinking-styles" target="_blank" rel="noopener">NHS (RNOH)</a></li>
+            <li>Hofmann S. G., Hay A. C. (2018). Rethinking avoidance. <i>Journal of Anxiety Disorders</i>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5879019/" target="_blank" rel="noopener">PMC5879019</a></li>
+            <li>Обзор: избегание поддерживает тревогу. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8938494/" target="_blank" rel="noopener">PMC8938494</a></li>
+          </ul>
+        </details>
+      </section>
+
+    </div>
+
+    <section class="section deep-bottom">
+      <div class="wrap">
+        <div class="deep-note reveal">
+          <h2>Понимать себя — уже забота о себе ♡</h2>
+          <p>Если ты узнал(а) себя в чём-то и тебе тяжело — это не значит, что с тобой «что-то не так». Это значит, что нервной системе нужна поддержка. Поговорить можно бесплатно и анонимно.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" data-open-help>Нужна помощь</button>
+            <a href="calm.html" class="btn btn-ghost">В уголок спокойствия</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+          <p class="footer-motto">Жизнь стоит того, чтобы за неё бороться.</p>
+          <p>Проект поддержки подростков и молодёжи. Сайт помогает разобраться, но не заменяет специалиста.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <a href="social.html">Социальные трудности</a>
+          <a href="mental.html">Психическое здоровье</a>
+          <a href="emotional.html">Эмоциональное состояние</a>
+          <a href="deeper.html">Понять себя глубже</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="calm.html">Уголок спокойствия</a>
+          <a href="index.html#support">Где найти помощь</a>
+          <a href="index.html#faq">Частые вопросы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Мы в сети</h4>
+          <a href="#">Telegram</a>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VivaLaVida. Сделано с заботой ♡</span>
+        <span>Тяжело прямо сейчас? Позвони <a href="tel:150"><b>150</b></a> — бесплатно и круглосуточно</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Закрыть">✕</button>
+      <h2 id="help-title">Нужна помощь прямо сейчас?</h2>
+      <p>Ты не один(одна). Позвони или напиши — тебя выслушают и не будут осуждать.</p>
+      <div class="help-phones">
+        <a href="tel:150"><b>150</b><span>Линия доверия для детей и молодёжи<small>бесплатно и круглосуточно</small></span></a>
+        <a href="https://wa.me/77081060810" target="_blank" rel="noopener"><b>💬</b><span>Линия 150 в WhatsApp<small>+7 708 106 08 10</small></span></a>
+        <a href="tel:111"><b>111</b><span>Контакт-центр по вопросам семьи и детей</span></a>
+        <a href="tel:112" class="urgent-line"><b>112</b><span>Экстренные службы<small>если есть опасность для жизни</small></span></a>
+      </div>
+      <p class="modal-note">Ещё можно рассказать взрослому, которому доверяешь: родителю, учителю, школьному психологу.</p>
+    </div>
+  </div>
+
+  <button class="quick-exit" data-quick-exit title="Быстро уйти с сайта (или нажми Esc два раза)">✕ Быстрый выход <small>Esc×2</small></button>
+<script src="js/lang/kk.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/deeper.js"></script>
+</body>
+</html>

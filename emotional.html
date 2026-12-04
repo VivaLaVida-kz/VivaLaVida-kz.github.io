@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Эмоциональное состояние — VivaLaVida</title>
+  <meta name="description" content="VivaLaVida — сайт поддержки для подростков: социальные трудности, психическое здоровье, эмоции и упражнения для спокойствия.">
+  <meta name="theme-color" content="#D8EDEB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pangolin&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <script>
+    try { var t = localStorage.getItem('vlv-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Главная</a></li>
+      <li class="nav-item">
+        <button class="nav-link active" aria-expanded="false">Разделы <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <a href="social.html" class="drop-link">
+            <span class="drop-ico">👥</span>
+            <span><b>Социальные трудности</b><small>Буллинг, семья, школа, общество</small></span>
+          </a>
+          <a href="mental.html" class="drop-link">
+            <span class="drop-ico">🧠</span>
+            <span><b>Психическое здоровье</b><small>Настроение, тревога, РПП, ОКР, СДВГ</small></span>
+          </a>
+          <a href="emotional.html" class="drop-link">
+            <span class="drop-ico">💜</span>
+            <span><b>Эмоциональное состояние</b><small>Стресс, выгорание, самооценка</small></span>
+          </a>
+          <a href="deeper.html" class="drop-link">
+            <span class="drop-ico">🔬</span>
+            <span><b>Понять себя глубже</b><small>Нервная система, мозг, эмоции, мысли</small></span>
+          </a>
+        </div>
+      </li>
+      <li><a href="deeper.html" class="nav-link">Понять себя</a></li>
+      <li><a href="calm.html" class="nav-link">Уголок спокойствия</a></li>
+      <li><a href="index.html#support" class="nav-link">Поддержка</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Контакты <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <!-- ЗАГЛУШКИ: впиши настоящие контакты вместо [скоро появится] -->
+          <a href="#" class="drop-link"><span class="drop-ico">✉</span><span><b>Почта</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">✈</span><span><b>Telegram</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">📷</span><span><b>Instagram</b><small>[скоро появится]</small></span></a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+            <a href="diary.html" class="theme-toggle" title="Мой дневник" aria-label="Мой дневник"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4.3" fill="currentColor"/><path d="M3.5 22c0-4.9 3.8-8.3 8.5-8.3s8.5 3.4 8.5 8.3z" fill="currentColor"/></svg></a>
+      <button class="theme-toggle lang-toggle" data-lang-toggle aria-label="Сменить язык">RU</button>
+            <button class="theme-toggle" data-theme-toggle aria-label="Ночная тема">☾</button>
+      <button class="btn btn-help" data-open-help><span class="dot"></span><span class="txt">Нужна помощь</span></button>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero-checkin">
+      <div class="hero-checkin-mascot">
+        <img src="images/kvoka3.png" alt="Квока" data-fallback="images/kvoka3.png">
+      </div>
+
+      <div class="hero-checkin-text reveal">
+        <a href="index.html" class="back-link">← На главную</a>
+        <h1 class="page-title">Эмоциональное состояние</h1>
+        <p class="page-intro">
+          Не всегда это диагноз — но всегда важно. Чувства — это сигналы,
+          и их можно понять.
+        </p>
+
+        <p class="checkin-question">Что ты чувствуешь сейчас?</p>
+        <div class="feel-chips">
+          <button class="feel-chip" data-open="anxiety">😟 Тревогу</button>
+          <button class="feel-chip" data-open="stress">😣 Постоянный стресс</button>
+          <button class="feel-chip" data-open="burnout">🪫 Нет сил</button>
+          <button class="feel-chip" data-open="selfesteem">🙈 Я хуже других</button>
+          <button class="feel-chip" data-open="motivation">🐌 Ничего не хочется</button>
+          <button class="feel-chip" data-open="guilt">😔 Вину или стыд</button>
+          <button class="feel-chip" data-open="misunderstood">🫥 Меня не понимают</button>
+        </div>
+      </div>
+    </section>
+
+
+  
+    <section class="deep-teaser-wrap">
+      <a href="deeper.html#bodymap" class="deep-teaser reveal">
+        <span class="dt-ico">💗</span>
+        <span class="dt-text"><b>Где эмоции живут в теле</b><small>Интерактивная карта тела, колесо эмоций и «пульт» нервной системы</small></span>
+        <span class="dt-go">Понять глубже →</span>
+      </a>
+    </section>
+
+    <section class="topic-layout">
+
+      <aside class="sidebar">
+        <p class="sidebar-title">💜 Эмоции</p>
+        <button class="side-link active" data-tab="anxiety"><span class="side-icon">😟</span> Тревога</button>
+        <button class="side-link" data-tab="stress"><span class="side-icon">😣</span> Постоянный стресс</button>
+        <button class="side-link" data-tab="burnout"><span class="side-icon">🪫</span> Выгорание</button>
+        <button class="side-link" data-tab="selfesteem"><span class="side-icon">🙈</span> Низкая самооценка</button>
+        <button class="side-link" data-tab="motivation"><span class="side-icon">🐌</span> Потеря мотивации</button>
+        <button class="side-link" data-tab="guilt"><span class="side-icon">😔</span> Вина и стыд</button>
+        <button class="side-link" data-tab="misunderstood"><span class="side-icon">🫥</span> Непонимание</button>
+      </aside>
+
+      <div class="tab-panels">
+
+        <div class="tab-panel active" id="anxiety">
+          <h2 class="panel-title">😟 Тревога</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Я всё время жду, что случится что-то плохое»</span>
+            <span>«Не могу перестать думать»</span>
+            <span>«Сердце колотится без причины»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Тревога — способ мозга подготовить нас к опасности. Иногда он «перестраховывается» и включает тревогу, даже когда опасности нет.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй прямо сейчас: «5-4-3-2-1»</h3>
+            <p>Назови 5 вещей, которые видишь, 4 — которые можешь потрогать, 3 — которые слышишь, 2 запаха и 1 вкус. Это возвращает внимание в «здесь и сейчас».</p>
+          </div>
+          <p class="when-help">Если тревога почти постоянная и мешает учиться, спать или общаться, загляни в раздел <a href="mental.html#anxiety">«Тревожные расстройства»</a> и поговори со специалистом.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#gas-brake" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>что происходит с телом, когда тревожно</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="stress">
+          <h2 class="panel-title">😣 Постоянный стресс</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Я ничего не успеваю»</span>
+            <span>«Не могу расслабиться даже на выходных»</span>
+            <span>«Всё раздражает»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Стресс помогает собраться в трудный момент. Но когда он не выключается неделями, организм устаёт: портится сон, болит голова, всё раздражает.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй прямо сейчас: «Разгрузка головы»</h3>
+            <p>Выпиши на бумагу всё, что тревожит. Отметь, на что ты можешь повлиять сегодня, и выбери один маленький шаг. Остальное подождёт.</p>
+          </div>
+          <p class="when-help">Если из-за стресса пропал сон, часто болит голова или живот, расскажи об этом взрослому, которому доверяешь.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#stress-response" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>стресс-реакция шаг за шагом</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="burnout">
+          <h2 class="panel-title">🪫 Выгорание</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Нет сил ни на что»</span>
+            <span>«Мне уже всё равно на оценки»</span>
+            <span>«Раньше нравилось, а теперь нет»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Выгорание приходит после долгого напряжения без отдыха. Это не лень: силы просто закончились, и им нужно восстановиться.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй прямо сейчас: «Настоящий отдых»</h3>
+            <p>Запланируй 20 минут без учёбы и телефона: прогулка, музыка, рисование. Отдых — это тоже важное дело, а не потеря времени.</p>
+          </div>
+          <p class="when-help">Если ничего не радует дольше двух недель, посмотри раздел <a href="mental.html#mood">«Настроение»</a>.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#window" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>почему, когда сил нет, нас «выключает»</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="selfesteem">
+          <h2 class="panel-title">🙈 Низкая самооценка</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Я хуже других»</span>
+            <span>«У меня ничего не получается»</span>
+            <span>«Со мной что-то не так»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Самооценка складывается из того, что мы слышим о себе от других и говорим себе сами. Внутренний критик часто бывает несправедливо строгим.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй сегодня: «Три вещи»</h3>
+            <p>Вечером запиши три вещи, которые у тебя получились за день, даже совсем маленькие. Через неделю перечитай.</p>
+          </div>
+          <p class="when-help">Если мысли о себе стали очень жёсткими и не отпускают, с этим можно прийти к психологу.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#traps" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>ловушки мышления, которые бьют по самооценке</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="motivation">
+          <h2 class="panel-title">🐌 Потеря мотивации</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Не могу заставить себя начать»</span>
+            <span>«Зачем вообще стараться?»</span>
+            <span>«Всё откладываю на потом»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Мотивация падает от усталости, страха ошибиться или когда цель кажется слишком большой и далёкой.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй прямо сейчас: «Правило 5 минут»</h3>
+            <p>Договорись с собой заняться делом всего 5 минут. Часто самое сложное — начать, а дальше идёт легче.</p>
+          </div>
+          <p class="when-help">Если не хочется вообще ничего и уже долго, это может быть связано с <a href="mental.html#mood">настроением</a>.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#plasticity" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>как формируются привычки</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="guilt">
+          <h2 class="panel-title">😔 Чувство вины и стыда</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Это всё из-за меня»</span>
+            <span>«Мне стыдно за себя»</span>
+            <span>«Я всех подвожу»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Вина говорит: «я поступил(а) плохо», а стыд — «я плохой(ая)». Вина помогает исправить ошибку, а стыд чаще просто ранит.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй прямо сейчас: «Как другу»</h3>
+            <p>Представь, что это случилось с твоим другом. Что бы ты ему сказал(а)? Попробуй сказать то же самое себе.</p>
+          </div>
+          <p class="when-help">Если тебе стыдно из-за того, что кто-то причинил тебе вред, — это не твоя вина. Расскажи взрослому или позвони на линию <b>150</b>.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#cbt" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>треугольник «мысли — чувства — поступки»</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="misunderstood">
+          <h2 class="panel-title">🫥 Непонимание</h2>
+          <p class="feel-label">Как это ощущается:</p>
+          <div class="thought-bubbles">
+            <span>«Меня никто не понимает»</span>
+            <span>«Я не такой(ая), как все»</span>
+            <span>«Мне не с кем поговорить»</span>
+          </div>
+          <div class="why-box">
+            <h3>Почему так бывает</h3>
+            <p>Это чувство знакомо очень многим подросткам: ты меняешься, и не всегда сразу находишь «своих» людей.</p>
+          </div>
+          <div class="try-box">
+            <h3>✨ Попробуй сегодня: «Одно сообщение»</h3>
+            <p>Напиши одному человеку, с которым тебе хоть немного комфортно. Или загляни в наше сообщество — там есть те, кто чувствует похоже.</p>
+          </div>
+          <p class="when-help">Если одиночество давит постоянно, с этим можно прийти к психологу или позвонить на линию <b>150</b>.</p>
+          <!-- Кнопка на страницу «Понять себя глубже» -->
+          <a href="deeper.html#wheel" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>колесо эмоций: как назвать то, что чувствуешь</span><span class="db-arr">→</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="breathe" style="padding: 40px 0 0;">
+      <div class="wrap">
+        <!-- Дыхание — такой же блок, как на главной (js/main.js, блок [10]) -->
+        <div class="breather reveal">
+          <div>
+            <span class="eyebrow">Попробуй сейчас</span>
+            <h2 class="section-title">🌬️ Подыши вместе с Квокой</h2>
+            <p>Следи за кругом: растёт — медленно вдыхай, уменьшается — медленно выдыхай. Повтори несколько раз.</p>
+            <div class="b-modes">
+              <button class="b-mode active" data-pattern="4,0,6,0">Спокойное 4–6</button>
+              <button class="b-mode" data-pattern="4,4,4,4">Квадрат 4–4–4–4</button>
+              <button class="b-mode" data-pattern="4,7,8,0">Расслабление 4–7–8</button>
+            </div>
+            <div class="b-controls">
+              <button class="btn btn-primary b-start">Начать <span class="arr">▶</span></button>
+              <span class="b-cycles">Циклов: 0</span>
+              <a href="calm.html" class="t-more">Больше упражнений <span>→</span></a>
+            </div>
+          </div>
+          <div class="b-stage">
+            <div class="b-ring"></div>
+            <div class="b-circle"></div>
+            <div class="b-label">
+              <span class="b-phase">Готов(а)?</span>
+              <span class="b-count">нажми «Начать»</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="extra-row" style="grid-template-columns: 1fr 1fr; padding: 24px 0 0;">
+          <div class="remember-card reveal">
+            <p>Все чувства<br>имеют право быть.<br>Ты справишься ♡</p>
+          </div>
+          <div class="resources-card reveal">
+            <h3>🔗 Куда обратиться</h3>
+            <a href="#" class="resource-link">Чат сообщества <span>↗</span></a>
+            <a href="#" class="resource-link">Чат-бот помощник <span>↗</span></a>
+            <a href="tel:150" class="resource-link">Линия доверия 150 <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+          <p class="footer-motto">Жизнь стоит того, чтобы за неё бороться.</p>
+          <p>Проект поддержки подростков и молодёжи. Сайт помогает разобраться, но не заменяет специалиста.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <a href="social.html">Социальные трудности</a>
+          <a href="mental.html">Психическое здоровье</a>
+          <a href="emotional.html">Эмоциональное состояние</a>
+          <a href="deeper.html">Понять себя глубже</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="calm.html">Уголок спокойствия</a>
+          <a href="index.html#support">Где найти помощь</a>
+          <a href="index.html#faq">Частые вопросы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Мы в сети</h4>
+          <!-- Впиши ссылки на свои страницы вместо # -->
+          <a href="#">Telegram</a>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VivaLaVida. Сделано с заботой ♡</span>
+        <span>Тяжело прямо сейчас? Позвони <a href="tel:150"><b>150</b></a> — бесплатно и круглосуточно</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Закрыть">✕</button>
+      <h2 id="help-title">Нужна помощь прямо сейчас?</h2>
+      <p>Ты не один(одна). Позвони или напиши — тебя выслушают и не будут осуждать.</p>
+      <div class="help-phones">
+        <a href="tel:150"><b>150</b><span>Линия доверия для детей и молодёжи<small>бесплатно и круглосуточно</small></span></a>
+        <a href="https://wa.me/77081060810" target="_blank" rel="noopener"><b>💬</b><span>Линия 150 в WhatsApp<small>+7 708 106 08 10</small></span></a>
+        <a href="tel:111"><b>111</b><span>Контакт-центр по вопросам семьи и детей</span></a>
+        <a href="tel:112" class="urgent-line"><b>112</b><span>Экстренные службы<small>если есть опасность для жизни</small></span></a>
+      </div>
+      <p class="modal-note">Ещё можно рассказать взрослому, которому доверяешь: родителю, учителю, школьному психологу.</p>
+    </div>
+  </div>
+
+  <button class="quick-exit" data-quick-exit title="Быстро уйти с сайта (или нажми Esc два раза)">✕ Быстрый выход <small>Esc×2</small></button>
+<script src="js/lang/kk.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/i18n.js"></script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

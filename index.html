@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VivaLaVida — жизнь стоит того, чтобы за неё бороться</title>
+  <meta name="description" content="VivaLaVida — сайт поддержки для подростков: социальные трудности, психическое здоровье, эмоции и упражнения для спокойствия.">
+  <meta name="theme-color" content="#D8EDEB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pangolin&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <script>
+    try { var t = localStorage.getItem('vlv-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Главная</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Разделы <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <a href="social.html" class="drop-link">
+            <span class="drop-ico">👥</span>
+            <span><b>Социальные трудности</b><small>Буллинг, семья, школа, общество</small></span>
+          </a>
+          <a href="mental.html" class="drop-link">
+            <span class="drop-ico">🧠</span>
+            <span><b>Психическое здоровье</b><small>Настроение, тревога, РПП, ОКР, СДВГ</small></span>
+          </a>
+          <a href="emotional.html" class="drop-link">
+            <span class="drop-ico">💜</span>
+            <span><b>Эмоциональное состояние</b><small>Стресс, выгорание, самооценка</small></span>
+          </a>
+          <a href="deeper.html" class="drop-link">
+            <span class="drop-ico">🔬</span>
+            <span><b>Понять себя глубже</b><small>Нервная система, мозг, эмоции, мысли</small></span>
+          </a>
+        </div>
+      </li>
+      <li><a href="deeper.html" class="nav-link">Понять себя</a></li>
+      <li><a href="calm.html" class="nav-link">Уголок спокойствия</a></li>
+      <li><a href="index.html#support" class="nav-link">Поддержка</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Контакты <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <!-- ЗАГЛУШКИ: впиши настоящие контакты вместо [скоро появится] -->
+          <a href="#" class="drop-link"><span class="drop-ico">✉</span><span><b>Почта</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">✈</span><span><b>Telegram</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">📷</span><span><b>Instagram</b><small>[скоро появится]</small></span></a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+            <a href="diary.html" class="theme-toggle" title="Мой дневник" aria-label="Мой дневник"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4.3" fill="currentColor"/><path d="M3.5 22c0-4.9 3.8-8.3 8.5-8.3s8.5 3.4 8.5 8.3z" fill="currentColor"/></svg></a>
+      <button class="theme-toggle lang-toggle" data-lang-toggle aria-label="Сменить язык">RU</button>
+            <button class="theme-toggle" data-theme-toggle aria-label="Ночная тема">☾</button>
+      <button class="btn btn-help" data-open-help><span class="dot"></span><span class="txt">Нужна помощь</span></button>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+
+    <section class="lagoon-hero">
+      <div class="wrap lagoon-grid">
+        <div class="lagoon-text reveal">
+          <p class="hello hand">привет, это VivaLaVida ♡</p>
+          <h1 class="hero-title">Жизнь стоит того, чтобы за неё
+            <span class="scribble">бороться
+              <!-- рукописное подчёркивание -->
+              <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C60 4 110 22 160 12 S250 6 296 14"/></svg>
+            </span>.
+          </h1>
+          <p class="hero-lead">
+            Тихое место, где можно разобраться, что с тобой происходит, помочь себе прямо сейчас
+            и найти тех, кто поможет по-настоящему. Без регистрации и без осуждения.
+          </p>
+          <div class="hero-buttons">
+            <a href="#doors" class="btn btn-primary">С чего начать? <span class="arr">↓</span></a>
+            <a href="#breathe" class="btn btn-ghost">Подышать минутку</a>
+          </div>
+        </div>
+
+        <div class="isle-visual reveal" style="--d: 0.2s">
+          <span class="ripple"></span>
+          <span class="ripple" style="--rd: -2s"></span>
+          <span class="ripple" style="--rd: -4s"></span>
+          <div class="isle-sand"></div>
+          <img src="images/kvoka.png" alt="Квока — маскот VivaLaVida" class="isle-mascot"
+               data-fallback="Здесь будет Квока (images/kvoka.png)">
+          <!-- Фразы в облачке сменяются сами. Можно дописать свои -->
+          <div class="speech hand" data-rotate='["Ты не один(а) ♡","Все чувства важны","Просить о помощи — нормально","Ты справишься 🐾","Я рядом"]'>
+            <span class="speech-text">Ты не один(а) ♡</span>
+          </div>
+        </div>
+      </div>
+
+  
+      <svg class="wave-divider" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 50 C180 90 360 10 540 40 S900 90 1080 50 S1320 10 1440 40 V90 H0 Z"/>
+      </svg>
+    </section>
+
+
+    <section class="section doors-section" id="doors">
+      <div class="wrap">
+        <span class="eyebrow">с чего начать</span>
+        <h2 class="section-title">Если тебе сейчас…</h2>
+        <p class="section-lead">Выбери то, что ближе всего, — и мы откроем нужную дверь.</p>
+
+        <div class="doors">
+          <a href="calm.html#breathe" class="door reveal"><span class="door-ico">🌊</span><span class="door-feel hand">тревожно, и сердце колотится</span><span class="door-go">подышим вместе →</span></a>
+          <a href="emotional.html#misunderstood" class="door reveal" style="--d: 0.05s"><span class="door-ico">🫧</span><span class="door-feel hand">одиноко, будто никто не понимает</span><span class="door-go">про непонимание →</span></a>
+          <a href="deeper.html" class="door reveal" style="--d: 0.1s"><span class="door-ico">🔬</span><span class="door-feel hand">непонятно, что со мной происходит</span><span class="door-go">понять себя глубже →</span></a>
+          <a href="social.html" class="door reveal" style="--d: 0.15s"><span class="door-ico">🏫</span><span class="door-feel hand">тяжело с людьми — в классе или дома</span><span class="door-go">социальные трудности →</span></a>
+          <a href="emotional.html#burnout" class="door reveal" style="--d: 0.2s"><span class="door-ico">🪫</span><span class="door-feel hand">нет сил ни на что</span><span class="door-go">про выгорание →</span></a>
+          <button class="door door-urgent reveal" style="--d: 0.25s" data-open-help><span class="door-ico">🛟</span><span class="door-feel hand">очень плохо и страшно за себя</span><span class="door-go">живые люди, сейчас →</span></button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="checkin" style="padding-top: 20px;">
+      <div class="wrap">
+        <div class="mood-card reveal">
+          <span class="eyebrow">чек-ин</span>
+          <h2 class="section-title">Как ты сегодня?</h2>
+          <p class="section-lead" style="margin: 0 auto;">Выбери, что ближе всего. Ответ никуда не отправляется — это только для тебя.</p>
+
+          <div class="mood-options">
+            <button class="mood-btn" data-mood="great"><span class="emo">😊</span>Отлично</button>
+            <button class="mood-btn" data-mood="ok"><span class="emo">🙂</span>Нормально</button>
+            <button class="mood-btn" data-mood="meh"><span class="emo">😐</span>Так себе</button>
+            <button class="mood-btn" data-mood="sad"><span class="emo">😔</span>Грустно</button>
+            <button class="mood-btn" data-mood="hard"><span class="emo">😣</span>Очень тяжело</button>
+          </div>
+
+          <div class="mood-result" hidden aria-live="polite"></div>
+          <p class="mood-note">🔒 Мы ничего не сохраняем и не видим твой ответ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lagoon-map-section" id="topics">
+      <div class="wrap">
+        <span class="eyebrow">карта сайта</span>
+        <h2 class="section-title">Острова VivaLaVida</h2>
+        <p class="section-lead">Плыви туда, что откликается. На каждом острове: что это, как распознать, что делать и куда обратиться.</p>
+
+        <div class="lagoon-map">
+          <svg class="route" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M150 120 C300 40 420 200 520 120 S760 60 850 150 S700 380 520 400 S240 470 150 380"/>
+          </svg>
+
+          <a href="social.html" class="isle isle-1 reveal">
+            <span class="isle-ico">👥</span>
+            <h3>Социальные трудности</h3>
+            <p>Буллинг, семья, школа, общество — когда сложно с людьми.</p>
+          </a>
+          <a href="mental.html" class="isle isle-2 reveal" style="--d: 0.08s">
+            <span class="isle-ico">🧠</span>
+            <h3>Психическое здоровье</h3>
+            <p>Настроение, тревога, РПП, ОКР, ПТСР, СДВГ — без стыда и мифов.</p>
+          </a>
+          <a href="emotional.html" class="isle isle-3 reveal" style="--d: 0.16s">
+            <span class="isle-ico">💗</span>
+            <h3>Эмоциональное состояние</h3>
+            <p>Стресс, выгорание, самооценка, вина. Чувства — это сигналы.</p>
+          </a>
+          <a href="deeper.html" class="isle isle-4 isle-new reveal" style="--d: 0.24s">
+            <span class="isle-badge hand">новое</span>
+            <span class="isle-ico">🔬</span>
+            <h3>Понять себя глубже</h3>
+            <p>Живые модели: нервная система, мозг, эмоции и мысли.</p>
+          </a>
+          <a href="calm.html" class="isle isle-5 reveal" style="--d: 0.32s">
+            <span class="isle-ico">🌿</span>
+            <h3>Уголок спокойствия</h3>
+            <p>Дыхание, 5-4-3-2-1, карточки поддержки, «отпусти мысль».</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section" style="padding-top: 10px;">
+      <div class="wrap">
+        <div class="peek reveal">
+          <div class="peek-text">
+            <span class="eyebrow">загляни внутрь</span>
+            <h2>Что происходит в теле, когда страшно?</h2>
+            <p>Двигай ползунки, нажимай на мозг, смешивай эмоции — и смотри, как всё связано. Простыми словами и с научными источниками.</p>
+          </div>
+          <div class="peek-links">
+            <a href="deeper.html#gas-brake"><span>🫀</span>Пульт тела</a>
+            <a href="deeper.html#window"><span>🪟</span>Окно толерантности</a>
+            <a href="deeper.html#brain"><span>🧠</span>Карта мозга</a>
+            <a href="deeper.html#wheel"><span>🎨</span>Колесо эмоций</a>
+            <a href="deeper.html#cbt"><span>🔺</span>Мысли и чувства</a>
+            <a href="deeper.html#traps"><span>🪤</span>Ловушки мышления</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="breathe">
+      <div class="wrap">
+        <div class="breather reveal">
+          <div>
+            <span class="eyebrow">уголок спокойствия</span>
+            <h2 class="section-title">Подыши вместе с Квокой</h2>
+            <p>Следи за кругом: растёт — медленно вдыхай, уменьшается — медленно выдыхай. Даже пара минут помогает телу успокоиться.</p>
+            <div class="b-modes">
+              <button class="b-mode active" data-pattern="4,0,6,0">Спокойное 4–6</button>
+              <button class="b-mode" data-pattern="4,4,4,4">Квадрат 4–4–4–4</button>
+              <button class="b-mode" data-pattern="4,7,8,0">Расслабление 4–7–8</button>
+            </div>
+            <div class="b-controls">
+              <button class="btn btn-primary b-start">Начать <span class="arr">▶</span></button>
+              <span class="b-cycles">Циклов: 0</span>
+              <a href="calm.html" class="t-more">Больше упражнений <span>→</span></a>
+            </div>
+          </div>
+          <div class="b-stage">
+            <div class="b-ring"></div>
+            <div class="b-circle"></div>
+            <div class="b-label">
+              <span class="b-phase">Готов(а)?</span>
+              <span class="b-count">нажми «Начать»</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <article class="letter reveal">
+          <span class="stamp">🔒 ничего<br>не сохраняем</span>
+          <p class="hand letter-hi">Привет! Я Квока ♡</p>
+          <p class="hand">Говорят, квокки — самые улыбчивые животные на свете. Но даже у нас бывают плохие дни.</p>
+          <p class="hand">VivaLaVida появилась, потому что о трудном часто молчат: стыдно, страшно или кажется, что «это ерунда». А это не ерунда.</p>
+          <p class="hand">Здесь можно спокойно разобраться, что происходит, помочь себе прямо сейчас и найти людей, которые помогут по-настоящему. Бесплатно!</p>
+          <p class="hand letter-sign">— Квока и команда VivaLaVida</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section" id="support">
+      <div class="wrap">
+        <span class="eyebrow">поддержка</span>
+        <h2 class="section-title">Где найти поддержку</h2>
+        <p class="section-lead">Выбери удобный для себя формат. Если тебе очень тяжело — сразу звони, это нормально.</p>
+
+        <div class="support-grid">
+          <div class="s-card reveal">
+            <span class="s-ico">💬</span>
+            <span class="badge-soon">скоро</span>
+            <h3>Сообщества</h3>
+            <p>Чаты, где люди с похожими трудностями поддерживают друг друга. С правилами и модераторами.</p>
+            <a href="#" class="s-link">Перейти к чатам →</a>
+          </div>
+          <div class="s-card reveal" style="--d: 0.12s">
+            <span class="s-ico">🤖</span>
+            <span class="badge-soon">скоро</span>
+            <h3>ИИ-помощник</h3>
+            <p>Выслушает и подскажет первые шаги. Это не психолог: если ситуация серьёзная, он сразу направит к живому специалисту.</p>
+            <a href="#" class="s-link">Начать чат →</a>
+          </div>
+          <div class="s-card s-urgent reveal" style="--d: 0.24s">
+            <span class="s-ico">🛟</span>
+            <h3>Профессиональная помощь</h3>
+            <div class="phone-list">
+              <a href="tel:150"><b>150</b> линия доверия, бесплатно и круглосуточно</a>
+              <a href="tel:111"><b>111</b> вопросы семьи и детей</a>
+              <a href="tel:112"><b>112</b> если есть опасность</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div style="text-align: center;">
+          <span class="eyebrow">вопросы</span>
+          <h2 class="section-title">Частые вопросы</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Нужно ли регистрироваться? Это анонимно?</summary>
+           <p>Регистрация не нужна: весь сайт работает без неё, а «Как ты сегодня?» и «Отпусти мысль» ничего не сохраняют. Аккаунт нужен только для «Моего дневника» — его записи хранятся в защищённой базе, видишь их только ты, и их можно удалить в любой момент.</p>
+          </details>
+          <details class="reveal">
+            <summary>Сайт заменяет психолога?</summary>
+            <p>Нет. Мы помогаем разобраться и показываем, куда идти дальше. Все данные ссылаются и основанны на исследованиях и заключениях психологов. Поставить диагноз и назначить лечение может только специалист.</p>
+          </details>
+          <details class="reveal">
+            <summary>Откуда информация на сайте?</summary>
+            <p>Тексты основаны на открытых научных и медицинских источниках — ссылки есть в разделе «Понять себя глубже». Модели там упрощены, чтобы их было легко понять.</p>
+          </details>
+          <details class="reveal">
+            <summary>Что делать, если мне плохо прямо сейчас?</summary>
+            <p>Нажми «Нужна помощь» в меню или позвони на линию доверия 150 — это бесплатно и круглосуточно. Если есть опасность для жизни — звони 112.</p>
+          </details>
+          <details class="reveal">
+            <summary>Как помочь другу, которому тяжело?</summary>
+            <p>Выслушай без осуждения и не обесценивай («да ерунда»). Предложи вместе рассказать взрослому, которому вы доверяете. Если другу угрожает опасность, не обещай хранить это в секрете — скажи взрослому.</p>
+          </details>
+          <details class="reveal">
+            <summary>Что за кнопка «Быстрый выход»?</summary>
+            <p>Она мгновенно открывает Google вместо нашего сайта — на случай, если тебе небезопасно, что кто-то увидит экран. Ещё можно два раза быстро нажать Esc.</p>
+          </details>
+          <details class="reveal">
+            <summary>Кто делает VivaLaVida?</summary>
+            <p>Проект создают школьники из Казахстана, которым не всё равно.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section" style="padding-top: 20px;">
+      <div class="wrap">
+        <div class="cta reveal">
+          <h2>Хочешь помочь проекту?</h2>
+          <p>Мы ищем авторов, дизайнеров, модераторов и психологов-консультантов. Вместе можно сделать больше.</p>
+          <!-- Впиши свою почту или ссылку на форму вместо # -->
+          <a href="#" class="btn">Написать нам <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+          <p class="footer-motto">Жизнь стоит того, чтобы за неё бороться.</p>
+          <p>Проект поддержки подростков и молодёжи. Сайт помогает разобраться, но не заменяет специалиста.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <a href="social.html">Социальные трудности</a>
+          <a href="mental.html">Психическое здоровье</a>
+          <a href="emotional.html">Эмоциональное состояние</a>
+          <a href="deeper.html">Понять себя глубже</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="calm.html">Уголок спокойствия</a>
+          <a href="index.html#support">Где найти помощь</a>
+          <a href="index.html#faq">Частые вопросы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Мы в сети</h4>
+          <!-- Впиши ссылки на свои страницы вместо # -->
+          <a href="#">Telegram</a>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VivaLaVida. Сделано с заботой ♡</span>
+        <span>Тяжело прямо сейчас? Позвони <a href="tel:150"><b>150</b></a> — бесплатно и круглосуточно</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Закрыть">✕</button>
+      <h2 id="help-title">Нужна помощь прямо сейчас?</h2>
+      <p>Ты не один(одна). Позвони или напиши — тебя выслушают и не будут осуждать.</p>
+      <div class="help-phones">
+        <a href="tel:150"><b>150</b><span>Линия доверия для детей и молодёжи<small>бесплатно и круглосуточно</small></span></a>
+        <a href="https://wa.me/77081060810" target="_blank" rel="noopener"><b>💬</b><span>Линия 150 в WhatsApp<small>+7 708 106 08 10</small></span></a>
+        <a href="tel:111"><b>111</b><span>Контакт-центр по вопросам семьи и детей</span></a>
+        <a href="tel:112" class="urgent-line"><b>112</b><span>Экстренные службы<small>если есть опасность для жизни</small></span></a>
+      </div>
+      <p class="modal-note">Ещё можно рассказать взрослому, которому доверяешь: родителю, учителю, школьному психологу.</p>
+    </div>
+  </div>
+
+ 
+  <button class="quick-exit" data-quick-exit title="Быстро уйти с сайта (или нажми Esc два раза)">✕ Быстрый выход <small>Esc×2</small></button>
+<script src="js/lang/kk.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/i18n.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

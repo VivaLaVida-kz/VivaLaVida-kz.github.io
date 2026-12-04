@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Социальные трудности — VivaLaVida</title>
+  <meta name="description" content="VivaLaVida — сайт поддержки для подростков: социальные трудности, психическое здоровье, эмоции и упражнения для спокойствия.">
+  <meta name="theme-color" content="#D8EDEB">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pangolin&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <script>
+    try { var t = localStorage.getItem('vlv-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Главная</a></li>
+      <li class="nav-item">
+        <button class="nav-link active" aria-expanded="false">Разделы <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <a href="social.html" class="drop-link">
+            <span class="drop-ico">👥</span>
+            <span><b>Социальные трудности</b><small>Буллинг, семья, школа, общество</small></span>
+          </a>
+          <a href="mental.html" class="drop-link">
+            <span class="drop-ico">🧠</span>
+            <span><b>Психическое здоровье</b><small>Настроение, тревога, РПП, ОКР, СДВГ</small></span>
+          </a>
+          <a href="emotional.html" class="drop-link">
+            <span class="drop-ico">💜</span>
+            <span><b>Эмоциональное состояние</b><small>Стресс, выгорание, самооценка</small></span>
+          </a>
+          <a href="deeper.html" class="drop-link">
+            <span class="drop-ico">🔬</span>
+            <span><b>Понять себя глубже</b><small>Нервная система, мозг, эмоции, мысли</small></span>
+          </a>
+        </div>
+      </li>
+      <li><a href="deeper.html" class="nav-link">Понять себя</a></li>
+      <li><a href="calm.html" class="nav-link">Уголок спокойствия</a></li>
+      <li><a href="index.html#support" class="nav-link">Поддержка</a></li>
+      <li class="nav-item">
+        <button class="nav-link" aria-expanded="false">Контакты <span class="chev">▾</span></button>
+        <div class="nav-drop">
+          <a href="#" class="drop-link"><span class="drop-ico">✉</span><span><b>Почта</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">✈</span><span><b>Telegram</b><small>[скоро появится]</small></span></a>
+          <a href="#" class="drop-link"><span class="drop-ico">📷</span><span><b>Instagram</b><small>[скоро появится]</small></span></a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+            <a href="diary.html" class="theme-toggle" title="Мой дневник" aria-label="Мой дневник"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4.3" fill="currentColor"/><path d="M3.5 22c0-4.9 3.8-8.3 8.5-8.3s8.5 3.4 8.5 8.3z" fill="currentColor"/></svg></a>
+      <button class="theme-toggle lang-toggle" data-lang-toggle aria-label="Сменить язык">RU</button>
+            <button class="theme-toggle" data-theme-toggle aria-label="Ночная тема">☾</button>
+      <button class="btn btn-help" data-open-help><span class="dot"></span><span class="txt">Нужна помощь</span></button>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="page-hero-text reveal">
+        <a href="index.html" class="back-link">← На главную</a>
+        <h1 class="page-title">Социальные трудности</h1>
+        <p class="page-intro">
+          Иногда жизнь в обществе может быть сложной.
+          Здесь ты найдёшь информацию о распространённых проблемах
+          и способах их решения.
+        </p>
+      </div>
+
+      <div class="page-hero-mascot">
+        <div class="mini-bubble">Ты не один(а).<br>Мы рядом ♡</div>
+        <!-- Та же картинка Квоки, что и на главной -->
+        <img src="images/kvoka.png" alt="Квока" class="page-mascot-img" data-fallback="images/kvoka.png">
+      </div>
+
+      <div class="help-card reveal">
+        <h3>Что делать, если тебе тяжело?</h3>
+        <p>Ты можешь написать чат-боту, зайти в наше сообщество или позвонить на линию доверия <b>150</b>.</p>
+        <button class="button" data-open-help style="border:none;cursor:pointer;font:inherit;font-weight:800;">Куда обратиться →</button>
+      </div>
+    </section>
+
+
+    <section class="topic-layout">
+
+      <aside class="sidebar">
+        <button class="side-link active" data-tab="communication"><span class="side-icon">👥</span> Общение и отношения</button>
+        <button class="side-link" data-tab="family"><span class="side-icon">🏠</span> Семья</button>
+        <button class="side-link" data-tab="school"><span class="side-icon">🎓</span> Школа и учёба</button>
+        <button class="side-link" data-tab="society"><span class="side-icon">🌍</span> Общество</button>
+      </aside>
+
+      <div class="tab-panels">
+
+        <div class="tab-panel active" id="communication">
+          <h2 class="panel-title">👥 Общение и отношения</h2>
+          <p class="panel-intro">Отношения с другими людьми — важная часть жизни. Но иногда они приносят больше боли, чем радости. Разберёмся, с чем ты можешь столкнуться:</p>
+
+          <div class="problem-grid">
+
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🫂</span>
+              <div>
+                <h3>Буллинг</h3>
+                <p>Травля, насмешки и исключение из компании могут сильно ранить. Узнай, как себя защитить и куда обратиться.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">💬</span>
+              <div>
+                <h3>Конфликты</h3>
+                <p>Ссоры — часть жизни. Важно знать, как решать их спокойно и честно.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">⚡</span>
+              <div>
+                <h3>Давление</h3>
+                <p>Когда от тебя требуют быть «как все» или делать то, чего ты не хочешь.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🛡️</span>
+              <div>
+                <h3>Нарушение личных границ</h3>
+                <p>Важно уметь говорить «нет» и защищать своё пространство.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">💔</span>
+              <div>
+                <h3>Токсичные отношения</h3>
+                <p>Как распознать нездоровые отношения и не потерять себя.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🆘</span>
+              <div>
+                <h3>Насилие и домогательства</h3>
+                <p>Если с тобой так поступили — это не твоя вина. Узнай, где найти помощь.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🥀</span>
+              <div>
+                <h3>Расставание</h3>
+                <p>Когда отношения заканчиваются, бывает очень больно. Как пережить это.</p>
+              </div>
+              <span class="card-arrow">→</span>
+            </a>
+          </div>
+          <a href="deeper.html#cbt" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>почему одна и та же ситуация ранит по-разному</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="family">
+          <h2 class="panel-title">🏠 Семья</h2>
+          <p class="panel-intro">Семья может быть опорой, но иногда дома бывает трудно. Ты не один(а) с этим:</p>
+
+          <div class="problem-grid">
+            <a href="#" class="problem-card">
+              <span class="problem-icon">💬</span>
+              <div><h3>Конфликты</h3><p>Ссоры с родителями, братьями или сёстрами. Как договориться.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🌫️</span>
+              <div><h3>Непонимание</h3><p>Когда кажется, что дома тебя не слышат. Как начать разговор.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🔄</span>
+              <div><h3>Семейные изменения</h3><p>Развод, переезд, новый член семьи — как пережить перемены.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🔒</span>
+              <div><h3>Гиперконтроль</h3><p>Когда родители контролируют каждый шаг. Как найти баланс.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🛡️</span>
+              <div><h3>Нарушение личных границ</h3><p>Твоё личное пространство важно — даже дома.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+          </div>
+          <a href="deeper.html#window" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>почему в ссоре так трудно думать спокойно</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="school">
+          <h2 class="panel-title">🎓 Школа и учёба</h2>
+          <p class="panel-intro">Школа — это не только уроки, но и люди, ожидания и стресс. Вот с чем часто сталкиваются:</p>
+
+          <div class="problem-grid">
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🫂</span>
+              <div><h3>Буллинг</h3><p>Травля в классе или школе. Как защитить себя и кому рассказать.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">📱</span>
+              <div><h3>Кибербуллинг</h3><p>Оскорбления и травля в интернете и чатах. Что с этим делать.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">💬</span>
+              <div><h3>Конфликты</h3><p>Ссоры с одноклассниками или учителями. Как их решать.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🔋</span>
+              <div><h3>Отсутствие мотивации</h3><p>Когда ничего не хочется учить. Почему так бывает и что помогает.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🧭</span>
+              <div><h3>Трудности адаптации</h3><p>Новая школа или класс. Как привыкнуть и найти своих.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">⚡</span>
+              <div><h3>Давление</h3><p>Оценки, экзамены, ожидания. Как не сгореть.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+          </div>
+          <a href="deeper.html#stress-response" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>что делает с телом стресс перед контрольной</span><span class="db-arr">→</span></a>
+        </div>
+
+        <div class="tab-panel" id="society">
+          <h2 class="panel-title">🌍 Общество</h2>
+          <p class="panel-intro">Иногда трудно не из-за конкретного человека, а из-за того, как устроено общество вокруг:</p>
+
+          <div class="problem-grid">
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🚫</span>
+              <div><h3>Дискриминация</h3><p>Когда к тебе относятся хуже из-за того, кто ты есть.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🎭</span>
+              <div><h3>Ожидания</h3><p>Каким «надо» быть. Как остаться собой.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🏝️</span>
+              <div><h3>Социальная изоляция</h3><p>Когда чувствуешь себя одиноко и не на своём месте.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">⚖️</span>
+              <div><h3>Неравенство</h3><p>Когда у людей разные возможности. Что можно сделать.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">👁️</span>
+              <div><h3>Предвзятое отношение</h3><p>Стереотипы и ярлыки. Как с ними справляться.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+            <a href="#" class="problem-card">
+              <span class="problem-icon">🗯️</span>
+              <div><h3>Осуждение</h3><p>Когда тебя критикуют и обсуждают. Как сохранить себя.</p></div>
+              <span class="card-arrow">→</span>
+            </a>
+          </div>
+          <a href="deeper.html#bodymap" class="deeper-btn"><span class="db-ico">🔬</span><span><small>Понять себя глубже</small>где в теле живут стыд, страх и злость</span><span class="db-arr">→</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="extra-row">
+
+      <div class="also-card reveal">
+        <div>
+          <h3>Также может быть сложно…</h3>
+          <p>Одиночество, грусть, чувство, что тебя не понимают? Загляни в раздел про эмоциональное состояние.</p>
+          <a href="emotional.html" class="button">Узнать больше →</a>
+        </div>
+        <img src="images/kvoka2.png" alt="" class="also-mascot" data-fallback="images/kvoka2.png">
+      </div>
+
+      <div class="resources-card reveal">
+        <h3>🔗 Полезные ресурсы</h3>
+        <a href="#" class="resource-link">Чат сообщества <span>↗</span></a>
+        <a href="#" class="resource-link">Чат-бот помощник <span>↗</span></a>
+        <a href="tel:150" class="resource-link">Линия доверия 150 (звонок) <span>↗</span></a>
+        <a href="https://wa.me/77081060810" target="_blank" class="resource-link">Линия 150 в WhatsApp <span>↗</span></a>
+      </div>
+
+      <div class="remember-card reveal">
+        <p>Помни:<br>просить о помощи —<br>это нормально ♡</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-heart">♡</span> VivaLaVida</a>
+          <p class="footer-motto">Жизнь стоит того, чтобы за неё бороться.</p>
+          <p>Проект поддержки подростков и молодёжи. Сайт помогает разобраться, но не заменяет специалиста.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <a href="social.html">Социальные трудности</a>
+          <a href="mental.html">Психическое здоровье</a>
+          <a href="emotional.html">Эмоциональное состояние</a>
+          <a href="deeper.html">Понять себя глубже</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="calm.html">Уголок спокойствия</a>
+          <a href="index.html#support">Где найти помощь</a>
+          <a href="index.html#faq">Частые вопросы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Мы в сети</h4>
+          <a href="#">Telegram</a>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VivaLaVida. Сделано с заботой ♡</span>
+        <span>Тяжело прямо сейчас? Позвони <a href="tel:150"><b>150</b></a> — бесплатно и круглосуточно</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Закрыть">✕</button>
+      <h2 id="help-title">Нужна помощь прямо сейчас?</h2>
+      <p>Ты не один(одна). Позвони или напиши — тебя выслушают и не будут осуждать.</p>
+      <div class="help-phones">
+        <a href="tel:150"><b>150</b><span>Линия доверия для детей и молодёжи<small>бесплатно и круглосуточно</small></span></a>
+        <a href="https://wa.me/77081060810" target="_blank" rel="noopener"><b>💬</b><span>Линия 150 в WhatsApp<small>+7 708 106 08 10</small></span></a>
+        <a href="tel:111"><b>111</b><span>Контакт-центр по вопросам семьи и детей</span></a>
+        <a href="tel:112" class="urgent-line"><b>112</b><span>Экстренные службы<small>если есть опасность для жизни</small></span></a>
+      </div>
+      <p class="modal-note">Ещё можно рассказать взрослому, которому доверяешь: родителю, учителю, школьному психологу.</p>
+    </div>
+  </div>
+
+  <button class="quick-exit" data-quick-exit title="Быстро уйти с сайта (или нажми Esc два раза)">✕ Быстрый выход <small>Esc×2</small></button>
+<script src="js/lang/kk.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
